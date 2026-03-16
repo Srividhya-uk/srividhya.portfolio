@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sri Vidhya Natarajan — Senior Creative Lead</title>
+<meta property="og:title" content="Sri Vidhya Natarajan — Senior Creative Lead"/>
+<meta property="og:description" content="9+ years shaping brands at McKinsey, Wells Fargo, GFG Alliance and UAE Government. UK-based. Open to full-time Senior Designer or Creative Lead roles."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://srividhya.co.uk/og-image.jpg"/>
+<meta property="og:url" content="https://srividhya.co.uk/"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Sri Vidhya Natarajan — Senior Creative Lead"/>
+<meta name="twitter:description" content="9+ years at McKinsey, Wells Fargo, UAE Government. UK-based."/>
+<meta name="description" content="Senior Creative Lead with 9+ years across McKinsey, Wells Fargo, GFG Alliance and UAE Government. Open to full-time roles in the UK."/>
+<script>try{if(localStorage.getItem('sv-t')==='light')document.documentElement.classList.add('light');}catch(e){}</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f0d14'/><text x='16' y='22' text-anchor='middle' font-size='18' fill='%23d4924a' font-family='Georgia'>S</text></svg>"/>
+<meta name="theme-color" content="#0f0d14" media="(prefers-color-scheme: dark)"/>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ══ TOKENS ══ */
+:root {
+  --g1:#b85070; --g2:#d4924a; --g3:#8b68d0; --g4:#c97040;
+  --green:#22c55e;
+  --fd:'Cormorant Garamond',Georgia,serif;
+  --fb:'Outfit',sans-serif;
+  --ease:.4s cubic-bezier(.4,0,.2,1);
+  --gtxt:linear-gradient(100deg,var(--g2) 0%,var(--g1) 33%,var(--g3) 66%,var(--g2) 100%);
+
+  /* DARK */
+  --bg:#0f0d14; --bg2:#15121d; --bg3:#1d1928; --bg4:#241f32;
+  --line:rgba(255,255,255,.07);
+  --txt:#f5f0ff; --muted:rgba(245,240,255,.72); --dim:rgba(245,240,255,.68);
+  --acc:#d4924a; --acc2:#8b68d0;
+  --nav-glass:rgba(15,13,20,.86);
+  --shadow:rgba(0,0,0,.6);
+}
+html.light {
+  --bg:#fefefe; --bg2:#faf8f5; --bg3:#f5f1ec; --bg4:#ede7de;
+  --line:rgba(100,60,20,.08);
+  --txt:#1a1208; --muted:rgba(26,18,8,.65); --dim:rgba(26,18,8,.45);
+  --acc:#b8701a; --acc2:#6e44bb;
+  --nav-glass:rgba(254,254,254,.94);
+  --shadow:rgba(60,30,10,.1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{transition:background-color .4s ease,color .4s ease;}
+body{
+  background:var(--bg);color:var(--txt);
+  font-family:var(--fb);font-weight:300;
+  overflow-x:hidden;cursor:none;
+  transition:background var(--ease),color var(--ease);
+}
+@media(hover:none){body{cursor:auto;}#cur,#cdot{display:none;}}
+
+/* ══ MESH BG ══ */
+#mesh{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.mb{position:absolute;border-radius:50%;filter:blur(90px);}
+.mb1{width:800px;height:800px;background:radial-gradient(circle,rgba(139,104,208,.38),transparent 68%);top:-180px;right:-120px;animation:mb1 20s ease-in-out infinite;}
+.mb2{width:650px;height:650px;background:radial-gradient(circle,rgba(212,146,74,.32),transparent 68%);bottom:-80px;left:-80px;animation:mb2 25s ease-in-out infinite;}
+.mb3{width:500px;height:500px;background:radial-gradient(circle,rgba(124,92,191,.28),transparent 68%);top:45%;left:38%;animation:mb3 18s ease-in-out infinite;}
+html.light .mb1{background:radial-gradient(circle,rgba(212,146,74,.22),transparent 60%);}
+html.light .mb2{background:radial-gradient(circle,rgba(139,104,208,.18),transparent 60%);}
+html.light .mb3{background:radial-gradient(circle,rgba(212,146,74,.15),transparent 60%);}
+@keyframes mb1{0%,100%{transform:translate(0,0) scale(1)}40%{transform:translate(-55px,75px) scale(1.1)}70%{transform:translate(35px,-45px) scale(.92)}}
+@keyframes mb2{0%,100%{transform:translate(0,0) scale(1)}35%{transform:translate(70px,-55px) scale(1.12)}65%{transform:translate(-35px,60px) scale(.9)}}
+@keyframes mb3{0%,100%{transform:translate(0,0)}50%{transform:translate(-70px,-55px) scale(1.18)}}
+
+/* Light mode gradient overlay */
+html.light body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 10%, rgba(212,146,74,.09) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 70% at 85% 90%, rgba(139,104,208,.07) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 60% 40%, rgba(212,146,74,.05) 0%, transparent 50%);
+}
+#grain{position:fixed;inset:0;pointer-events:none;z-index:4;opacity:.055;}
+nav,main,footer,.companies,.tape{position:relative;z-index:10;}
+
+/* ══ SKIP ══ */
+.skip{position:absolute;top:-9em;left:1rem;z-index:9999;background:var(--g1);color:#fff;padding:.6em 1.2em;border-radius:6px;text-decoration:none;font-size:.875rem;}
+.skip:focus{top:1rem;}
+
+/* ══ CURSOR ══ */
+#cur{
+  position:fixed;z-index:600;pointer-events:none;
+  width:44px;height:44px;border-radius:50%;
+  background:#ffffff;
+  mix-blend-mode:difference;
+  transform:translate(-50%,-50%);
+  transition:width .55s cubic-bezier(.16,1,.3,1),height .55s cubic-bezier(.16,1,.3,1),opacity .2s;
+  will-change:left,top;
+}
+#cur.big{width:100px;height:100px;}
+#cur.labeled{width:100px;height:100px;}
+#cur.hide{opacity:0;}
+#cdot{display:none;}
+
+/* ══ NAV ══ */
+#nav{
+  position:fixed;inset:0 0 auto 0;z-index:500;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 56px;
+  border-bottom:1px solid transparent;
+  transition:padding var(--ease),background var(--ease),border-color var(--ease),box-shadow var(--ease);
+}
+#nav{transition:padding var(--ease),background .4s ease,border-color .4s ease,box-shadow var(--ease);}#nav.scrolled{padding:13px 56px;background:var(--nav-glass);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border-color:var(--line);box-shadow:0 4px 40px var(--shadow);}
+.nav-logo{font-family:var(--fd);font-size:17px;font-weight:600;color:var(--txt);text-decoration:none;flex-shrink:0;}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center;}
+.nav-links a{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;position:relative;padding-bottom:2px;}
+.nav-links a::after{content:'';position:absolute;bottom:0;left:0;right:100%;height:1px;background:linear-gradient(90deg,var(--g1),var(--g2));transition:right .25s;}
+.nav-links a:hover{color:var(--txt);}
+.nav-links a:hover::after{right:0;}
+.nav-end{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+
+#themeBtn{position:relative;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);background:none;color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color .2s,color .2s,background .2s;overflow:hidden;}
+#themeBtn:hover{border-color:var(--acc);color:var(--acc);background:var(--bg2);}
+#themeBtn .ti{position:absolute;display:flex;align-items:center;justify-content:center;transition:opacity .25s,transform .25s;}
+#themeBtn .ti-moon{opacity:1;transform:scale(1);}
+#themeBtn .ti-sun{opacity:0;transform:scale(.4);}
+html.light #themeBtn .ti-moon{opacity:0;transform:scale(.4);}
+html.light #themeBtn .ti-sun{opacity:1;transform:scale(1);}
+
+.nav-hire{background:linear-gradient(100deg,var(--g2),var(--g3));color:#fff;border:none;border-radius:100px;padding:9px 20px;font-family:var(--fb);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:filter .2s,transform .2s;}
+.nav-hire:hover{filter:brightness(1.12);transform:scale(1.04);}
+
+/* ══ HERO ══ */
+#hero{
+  position:relative;min-height:100vh;min-height:100dvh;
+  display:grid;
+  grid-template-columns:1fr auto;
+  grid-template-rows:1fr;
+  align-items:center;
+  column-gap:56px;
+  padding:100px 56px 48px;
+  overflow:hidden;
+}
+
+
+
+/* ── HERO SPOTLIGHT (cursor-reactive) ── */
+#hero-spotlight{
+  position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:radial-gradient(
+    700px circle at var(--sx,50%) var(--sy,50%),
+    rgba(212,146,74,.18),
+    transparent 55%
+  );
+  opacity:0;transition:opacity .4s;
+}
+#hero:hover #hero-spotlight{opacity:1;}
+html.light #hero-spotlight{
+  background:radial-gradient(
+    700px circle at var(--sx,50%) var(--sy,50%),
+    rgba(139,104,208,.22),
+    transparent 55%
+  );
+}
+
+.hero-name-line{display:none;}
+.hero-kicker{display:flex;align-items:center;gap:0;margin-bottom:26px;animation:fu .8s .1s both;}
+.hero-kicker-bar{display:none;}
+.hero-kicker span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;background:linear-gradient(90deg,var(--g2),var(--g3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+
+.hero-h1{font-family:var(--fd);font-size:clamp(19px,3.2vw,46px);line-height:.96;letter-spacing:-.02em;font-weight:300;}
+.hero-h1 .ln{display:block;overflow:visible;padding-bottom:.05em;}
+.hero-h1 .ln span{display:inline-block;animation:su 1.1s cubic-bezier(.16,1,.3,1) both;}
+.hero-h1 .ln:nth-child(1) span{animation-delay:.16s;}
+.hero-h1 .ln:nth-child(2) span{animation-delay:.28s;}
+.hero-h1 .ln:nth-child(3) span{animation-delay:.39s;}
+.hero-h1 em{font-style:italic;font-weight:300;color:var(--dim);}
+.hero-h1 .gw{font-weight:600;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;background-size:300% auto;animation:gradShift 4s linear infinite;}
+
+/* hero lower: text left, stats right — no wrapping */
+.hero-left-content{
+  display:flex;flex-direction:column;justify-content:center;
+  grid-column:1;grid-row:1;
+  min-width:0;
+}
+.hero-lower{
+  margin-top:28px;padding-top:28px;
+  border-top:1px solid var(--line);
+  animation:fu .8s .5s both;
+}
+.hero-desc-wrap{max-width:400px;}
+.hero-desc{
+  font-size:15px;line-height:1.75;color:var(--muted);
+}
+.hero-desc strong{color:var(--txt);font-weight:400;}
+.hero-right{
+  grid-column:2;grid-row:1;
+  display:flex;flex-direction:column;align-items:flex-start;
+  gap:20px;flex-shrink:0;
+  min-width:200px;
+  animation:fu .8s .6s both;
+}
+.hero-stats{display:flex;gap:24px;flex-wrap:wrap;}
+.sn{font-family:var(--fd);font-size:38px;font-weight:300;line-height:1;letter-spacing:-.02em;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.sl{font-size:10px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;margin-top:5px;}
+.status-pill{display:flex;align-items:center;gap:8px;border:1px solid rgba(212,144,40,.35);border-radius:100px;padding:7px 15px;font-size:11px;color:var(--muted);letter-spacing:.05em;background:rgba(212,144,40,.07);}
+.sdot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 2s ease-in-out infinite;flex-shrink:0;}
+.hero-btns{display:flex;gap:10px;}
+.bp{background:linear-gradient(100deg,var(--g2),var(--g3));color:#fff;border:none;border-radius:100px;padding:13px 26px;font-family:var(--fb);font-size:13px;font-weight:500;cursor:pointer;transition:filter .2s,transform .2s;}
+.bp:hover{filter:brightness(1.1);transform:scale(1.04);}
+.bg{background:none;border:1.5px solid var(--line);color:var(--muted);border-radius:100px;padding:13px 26px;font-family:var(--fb);font-size:13px;cursor:pointer;transition:border-color .2s,color .2s;}
+.bg:hover{border-color:var(--acc);color:var(--acc);}
+
+/* ══ COMPANIES ══ */
+.companies{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 56px;display:flex;flex-direction:column;align-items:center;gap:10px;transition:background var(--ease);}
+.co-lbl{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-right:0;white-space:nowrap;text-align:center;}
+.co-list{display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:center;}
+.co{font-size:12px;color:var(--dim);transition:color .2s,opacity .2s;font-weight:400;}
+.co:nth-child(1){color:#b8701a;}.co:nth-child(3){color:#7b5ea7;}.co:nth-child(5){color:#c47a3a;}.co:nth-child(7){color:#5a7fb5;}.co:nth-child(9){color:#7b5ea7;}.co:nth-child(11){color:#a05a4a;}
+.co:hover{color:var(--acc);}
+.co-dot{color:var(--line);}
+
+/* ══ SECTIONS ══ */
+section{padding:108px 56px;position:relative;transition:background .4s ease,border-color .4s ease;z-index:1;}
+.stag{display:flex;align-items:center;gap:11px;margin-bottom:16px;}
+.stag-bar{width:22px;height:1px;background:linear-gradient(90deg,var(--g1),var(--g2));flex-shrink:0;}
+.stag span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);}
+.sh{font-family:var(--fd);font-size:clamp(28px,3.8vw,52px);font-weight:300;line-height:1.15;letter-spacing:-.01em;margin-bottom:48px;color:var(--txt);word-break:keep-all;overflow-wrap:break-word;overflow:visible;}
+.sh em{font-style:italic;}
+
+/* ══ WORK ══ */
+#work{background:var(--bg);overflow:visible;}
+.upload-note{display:none;}
+.upload-note svg{color:var(--acc);flex-shrink:0;}
+.wgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;min-height:200px;}
+@supports not (aspect-ratio:1){
+  .wcard::before{content:'';display:block;padding-top:62.5%;}
+  .wcard:first-child::before{padding-top:56.25%;}
+}
+.wcard{position:relative;overflow:hidden;background:var(--bg3);aspect-ratio:16/10;cursor:pointer;outline:none;transition:transform .5s cubic-bezier(.16,1,.3,1);}
+.wcard:first-child{grid-column:span 2;aspect-ratio:16/8;}
+.wcard-inner{position:absolute;inset:-6%;will-change:transform;transition:transform .5s cubic-bezier(.16,1,.3,1);}
+.wcard:hover .wcard-inner{transform:scale(1.05);}
+.wcard-bg{position:absolute;inset:0;}
+.wc1 .wcard-bg{background:linear-gradient(135deg,#200a1a,#3d1030);}
+.wc2 .wcard-bg{background:linear-gradient(135deg,#0d1020,#1a2040);}
+.wc3 .wcard-bg{background:linear-gradient(135deg,#200a10,#3d1820);}
+.wc4 .wcard-bg{background:linear-gradient(135deg,#0a1410,#182808);}
+.wc5 .wcard-bg{background:linear-gradient(135deg,#1e1400,#382800);}
+.wc1 .wcard-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 70% 38%,rgba(212,96,122,.35),transparent 70%);}
+.wc2 .wcard-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 30% 60%,rgba(40,115,215,.28),transparent 70%);}
+.wc3 .wcard-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 60% 50%,rgba(201,147,74,.30),transparent 70%);}
+.wc4 .wcard-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 40% 40%,rgba(55,175,95,.22),transparent 70%);}
+.wc5 .wcard-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 60%,rgba(201,147,74,.28),transparent 70%);}
+.wcard-img{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .5s;}
+.wcard-img.on{opacity:1;}
+.wcard-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,.06) 55%,transparent 100%);}
+.wcard-info{position:absolute;bottom:0;left:0;right:0;padding:24px 28px;transform:translateY(5px);transition:transform .32s;}
+.wcard:hover .wcard-info{transform:translateY(0);}
+.wcard-tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.wcard-title{font-family:var(--fd);font-size:22px;font-weight:300;color:#f5f0ff;line-height:1.2;margin-bottom:6px;}
+/* wcard first-child title size override removed — all cards uniform */
+.wcard-sub{font-size:12px;color:rgba(245,240,255,.5);line-height:1.6;margin-top:2px;}
+.wcard-arr{position:absolute;top:20px;right:20px;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;font-size:14px;opacity:0;transform:scale(.7) rotate(-45deg);transition:opacity .28s,transform .28s;}
+.wcard:hover .wcard-arr{opacity:1;transform:scale(1) rotate(0);}
+.upload-zone{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.45);backdrop-filter:blur(3px);opacity:0;transition:opacity .28s;z-index:8;}
+.wcard:hover .upload-zone{opacity:1;}
+.uz-inner{display:flex;flex-direction:column;align-items:center;gap:7px;border:1.5px dashed rgba(255,255,255,.35);border-radius:10px;padding:14px 22px;cursor:pointer;transition:border-color .2s;}
+.uz-inner:hover{border-color:var(--g1);}
+.uz-icon{font-size:20px;}
+.uz-txt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);}
+.upload-input{display:none;}
+
+/* ══ TAPE ══ */
+.tape{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;overflow:hidden;transition:background var(--ease);}
+.tape-track{display:flex;white-space:nowrap;animation:ticker 60s linear infinite;}
+.tape-item{flex-shrink:0;padding:0 30px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);}
+.tape-item span{margin-right:9px;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+
+/* ══════════════════════════════════
+   ABOUT  — left text, right highlights
+   3 tabs: My Story / Experience / Skills & Awards
+══════════════════════════════════ */
+#about{background:var(--bg2);}
+
+/* tab nav */
+.about-tabs-nav{
+  display:flex;margin-bottom:52px;
+  border-bottom:1px solid var(--line);
+}
+.atnav{
+  padding:14px 28px;font-family:var(--fb);font-size:12px;
+  letter-spacing:.1em;text-transform:uppercase;
+  background:none;border:none;cursor:pointer;color:var(--dim);
+  border-bottom:2px solid transparent;margin-bottom:-1px;
+  transition:color .2s,border-color .2s;
+}
+.atnav:hover{color:var(--muted);}
+.atnav.active{color:var(--acc);border-bottom-color:var(--g1);}.atnav.active:hover{color:var(--acc);}
+
+.about-tab{display:none;}
+.about-tab.active{display:block;animation:fu .45s ease both;}
+
+/* ── MY STORY: text left + stat cards right ── */
+.story-layout{
+  display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;
+}
+/* Bio: 2-col with a big pull quote on left */
+.story-bio{
+  display:block;
+  max-width:640px;
+}
+.story-bio-text{font-size:15px;line-height:1.9;color:var(--muted);}
+.story-bio-text strong{color:var(--txt);font-weight:400;}
+.story-bio-text p+p{margin-top:20px;}
+
+/* Stats: 4 cards in a row */
+.stat-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.scard-stat{
+  padding:24px 20px 24px 0;
+  border-top:1px solid var(--line);
+  background:none;
+  transition:border-color .3s;
+  display:flex;flex-direction:column;gap:10px;
+}
+.scard-stat:hover{border-top-color:var(--acc);}
+
+/* animated SVG line icons */
+.stat-icon svg{display:block;overflow:visible;}
+.stat-icon svg path,.stat-icon svg circle,.stat-icon svg line,.stat-icon svg polyline,.stat-icon svg rect{
+  stroke-dasharray:100;stroke-dashoffset:0;
+  transition:stroke-dashoffset 1s cubic-bezier(.16,1,.3,1);
+}
+.scard-stat:hover svg path,
+.scard-stat:hover svg circle,
+.scard-stat:hover svg line,
+.scard-stat:hover svg polyline,
+.scard-stat:hover svg rect{stroke-dashoffset:0;}
+/* trigger on page load too */
+.scard-stat.drawn svg path,
+.scard-stat.drawn svg circle,
+.scard-stat.drawn svg line,
+.scard-stat.drawn svg polyline,
+.scard-stat.drawn svg rect{stroke-dashoffset:0;}
+
+.scard-stat-n{font-family:var(--fd);font-size:48px;font-weight:300;line-height:1;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-.02em;}
+.scard-stat-l{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:4px;}
+
+/* ── EXPERIENCE ── */
+
+/* ── TIMELINE HORIZONTAL (desktop) ── */
+.tl{
+  display:flex;flex-direction:row;
+  overflow-x:auto;overflow-y:visible;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  cursor:grab;
+  padding:40px 0 24px;
+  position:relative;
+  gap:0;
+}
+.tl::-webkit-scrollbar{display:none;}
+.tl:active{cursor:grabbing;}
+/* horizontal line removed */
+.tl-item{
+  flex:0 0 240px;
+  scroll-snap-align:start;
+  position:relative;
+  padding:24px 28px 0 0;
+  z-index:1;
+}
+.tl-item:last-child{flex:0 0 220px;}
+.tl-dot{display:none;}
+.tl-date{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:8px;display:block;}
+.tl-role{font-size:14px;font-weight:500;color:var(--txt);margin-bottom:4px;line-height:1.3;}
+.tl-co{font-size:12px;color:var(--muted);margin-bottom:6px;line-height:1.4;}
+.tl-desc{font-size:12px;line-height:1.65;color:var(--dim);}
+
+/* drag hint */
+.tl-hint{
+  font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--dim);display:flex;align-items:center;gap:6px;
+  margin-bottom:12px;
+  animation:kHintPulse 2s ease-in-out 1s 3 both;
+}
+.tl-hint svg{animation:kHintSlide 1.5s ease-in-out 1s 3 both;}
+
+/* ── TIMELINE VERTICAL (mobile) ── */
+@media(max-width:960px){
+  .tl{
+    flex-direction:column;overflow-x:visible;
+    scroll-snap-type:none;cursor:default;
+    padding:0 0 0 28px;gap:0;
+  }
+  /* tl::before removed */
+  .tl-item{flex:none;padding:0 0 28px 0;width:100%;}
+  .tl-item:last-child{flex:none;padding-bottom:0;}
+  .tl-dot{display:none;}
+}
+
+
+/* ── SKILLS & AWARDS: two column ── */
+.skills-awards{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+
+.sblk-ttl{font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--line);background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.skill-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;}
+.skill-name{font-size:14px;color:var(--muted);}
+.skill-bar{width:130px;height:2px;background:var(--line);border-radius:2px;overflow:hidden;}
+.skill-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.16,1,.3,1);}
+
+.tools-grid{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:32px;}
+.tpill{border:1px solid var(--line);border-radius:100px;padding:7px 14px;font-size:12px;color:var(--muted);transition:border-color .2s,color .2s,background .2s;}
+.tpill:hover{border-color:var(--acc);color:var(--acc);background:rgba(212,146,74,.06);}
+
+/* award items with animated icon */
+.alist{display:flex;flex-direction:column;gap:12px;}
+.aitm{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;transition:border-color .2s,background .2s;}
+.aitm:hover{border-color:rgba(212,146,74,.4);background:var(--bg3);}
+.aitm:hover svg path,.aitm:hover svg polyline,.aitm:hover svg line{stroke-dashoffset:0;}
+.aitm-icon{flex-shrink:0;margin-top:1px;}
+.aitm-icon svg path,.aitm-icon svg polyline,.aitm-icon svg line{stroke-dasharray:100;stroke-dashoffset:0;}
+.atxt{font-size:13px;color:var(--muted);line-height:1.5;}
+.atxt strong{color:var(--txt);font-weight:400;}
+
+/* ══ SERVICES ══ */
+#services{background:var(--bg);}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+.scard{padding:34px 28px;border:1px solid transparent;position:relative;overflow:hidden;background:var(--bg2);transition:background var(--ease),border-color .2s,transform .2s;}
+.scard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3));transform:scaleX(0);transform-origin:left;transition:transform .38s;}
+.scard:hover{background:var(--bg3);border-color:var(--line);transform:translateY(-3px);}
+.scard:hover::before{transform:scaleX(1);}
+.snum{font-family:var(--fd);font-size:42px;font-weight:300;line-height:1;margin-bottom:16px;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;opacity:.35;}
+.stitle{font-family:var(--fd);font-size:20px;font-weight:300;color:var(--txt);margin-bottom:11px;line-height:1.2;}
+.sdesc{font-size:13px;line-height:1.8;color:var(--muted);}
+
+/* ══ CONTACT — no form, full-width link cards ══ */
+#contact{background:var(--bg2);}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start;}
+.ctag{font-family:var(--fd);font-size:clamp(28px,3.5vw,50px);font-weight:300;line-height:1.05;margin-bottom:22px;}
+.ctag em{font-style:italic;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.cbody{font-size:15px;line-height:1.82;color:var(--muted);margin-bottom:0;}
+
+.clinks{display:flex;flex-direction:column;gap:12px;}
+.clink{
+  display:flex;align-items:center;gap:18px;
+  padding:18px 22px;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:var(--muted);
+  transition:border-color .25s,color .25s,background .25s,transform .25s;
+}
+.clink:hover{border-color:rgba(212,146,74,.4);color:var(--txt);background:var(--bg3);transform:translateX(5px);}
+.clink-icon{
+  width:36px;height:36px;border-radius:50%;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);
+  background:linear-gradient(135deg,rgba(212,146,74,.1),rgba(139,104,208,.08));
+  transition:border-color .25s;
+}
+.clink:hover .clink-icon{border-color:rgba(212,146,74,.5);}
+.clink-icon svg{display:block;}
+.clink-icon svg path,.clink-icon svg circle,.clink-icon svg polyline,.clink-icon svg line{
+  stroke-dasharray:100;stroke-dashoffset:0;
+  transition:stroke-dashoffset .3s cubic-bezier(.16,1,.3,1);
+}
+.clink:hover .clink-icon svg path,
+.clink:hover .clink-icon svg circle,
+.clink:hover .clink-icon svg polyline,
+.clink:hover .clink-icon svg line{stroke-dashoffset:0;}
+.clink-body{flex:1;min-width:0;}
+.clink-lbl{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:3px;}
+.clink-val{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.clink-arr{font-size:18px;background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;flex-shrink:0;}
+
+
+/* ══ CONTACT REDESIGN ══ */
+.contact-new{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.contact-new-left{}
+.contact-new-right{display:flex;flex-direction:column;gap:14px;}
+@media(max-width:960px){.contact-new{grid-template-columns:1fr;gap:32px;}}
+.contact-big-text{
+  font-family:var(--fd);
+  font-size:clamp(19px,3.2vw,46px);
+  font-weight:300;line-height:1.05;
+  letter-spacing:-.025em;
+  color:var(--txt);
+  margin-bottom:56px;
+}
+.contact-big-text em{font-style:italic;color:var(--dim);}
+.contact-big-text .ct-hl{
+  background:var(--gtxt);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;
+  font-weight:600;
+}
+.contact-avail{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:40px;
+}
+.contact-avail-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--green);box-shadow:0 0 10px var(--green);
+  animation:pulse 2s ease-in-out infinite;flex-shrink:0;
+}
+/* Big email CTA */
+.contact-email-cta{
+  display:block;
+  font-family:var(--fb);font-size:clamp(14px,1.6vw,22px);
+  font-weight:300;letter-spacing:.02em;
+  color:var(--muted);text-decoration:none;
+  border-bottom:1px solid var(--line);
+  padding-bottom:20px;margin-bottom:40px;
+  transition:color .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.contact-email-cta::after{
+  content:'';position:absolute;bottom:-1px;left:0;width:0;height:1px;
+  background:var(--gtxt);transition:width .5s cubic-bezier(.16,1,.3,1);
+}
+.contact-email-cta:hover{color:var(--txt);}
+.contact-email-cta:hover::after{width:100%;}
+.contact-email-prefix{
+  font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--dim);display:block;margin-bottom:8px;
+}
+/* Row of 3 other links */
+.contact-links-row{
+  display:flex;gap:14px;
+  flex-wrap:wrap;
+  margin-top:8px;
+}
+.contact-new-right .contact-links-row{
+  flex-direction:column;gap:12px;flex-wrap:nowrap;
+}
+.contact-link-item{
+  display:flex;align-items:center;gap:14px;
+  padding:18px 24px;
+  border:1px solid var(--line);
+  border-radius:100px;
+  text-decoration:none;color:var(--muted);
+  background:var(--bg2);
+  transition:border-color .25s,color .25s,background .25s,transform .25s,box-shadow .25s;
+  position:relative;overflow:hidden;
+  flex-shrink:0;
+}
+.contact-link-item::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(212,146,74,.06),rgba(139,104,208,.06));
+  opacity:0;transition:opacity .3s;
+}
+.contact-link-item:hover{
+  border-color:rgba(212,146,74,.5);
+  color:var(--txt);
+  transform:translateY(-2px);
+  box-shadow:0 8px 28px rgba(212,146,74,.12);
+}
+.contact-link-item:hover::before{opacity:1;}
+.contact-link-item:hover .cli-arrow{transform:translate(2px,-2px);}
+.cli-icon{
+  width:32px;height:32px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(212,146,74,.15),rgba(139,104,208,.15));
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.cli-icon svg{width:14px;height:14px;stroke:var(--acc);}
+.cli-text{display:flex;flex-direction:column;gap:2px;}
+.cli-label{
+  font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--dim);
+}
+.cli-value{font-size:13px;font-weight:400;color:inherit;}
+.cli-arrow{
+  font-size:14px;margin-left:4px;
+  background:var(--gtxt);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;
+  transition:transform .25s;flex-shrink:0;
+}
+@media(max-width:960px){
+  .contact-links-row{gap:10px;}
+  .contact-link-item{padding:14px 18px;gap:10px;}
+}
+/* ══ FOOTER ══ */
+footer{background:var(--bg);border-top:1px solid var(--line);padding:26px 56px;display:flex;justify-content:space-between;align-items:center;transition:background var(--ease);}
+.flogo{font-family:var(--fd);font-size:15px;font-weight:600;color:var(--txt);}
+.fcopy{font-size:12px;color:var(--dim);}
+.flinks{display:flex;gap:20px;}
+.flinks a{font-size:11px;color:var(--muted);text-decoration:none;letter-spacing:.08em;transition:color .2s;}
+.flinks a:hover{color:var(--acc);}
+
+
+
+/* ══ HAMBURGER + MOBILE NAV ══ */
+#hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;z-index:600;}
+#hamburger span{display:block;width:22px;height:1.5px;background:var(--txt);border-radius:2px;transition:transform .3s,opacity .3s;}
+#hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+#hamburger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+#hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+#mob-nav{display:none;position:fixed;inset:0;z-index:490;background:var(--bg);padding:100px 32px 40px;flex-direction:column;gap:8px;}
+#mob-nav.open{display:flex;}
+#mob-nav a{font-family:var(--fd);font-size:clamp(32px,8vw,52px);font-weight:300;color:var(--txt);text-decoration:none;letter-spacing:-.01em;padding:8px 0;border-bottom:1px solid var(--line);transition:color .2s;}
+#mob-nav a:hover{color:var(--acc);}
+@media(max-width:960px){#hamburger{display:flex;}.nav-links{display:none;}}
+
+/* ── CURSOR TEXT LABEL (zajno-style) ── */
+#cur::after{
+  content:attr(data-label);
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  font-family:var(--fb);font-size:9px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;
+  color:#000;mix-blend-mode:normal;
+  opacity:0;transition:opacity .2s;
+  white-space:nowrap;pointer-events:none;
+}
+#cur.labeled::after{opacity:1;}
+#cur.labeled{width:80px;height:80px;}
+
+/* ── CURSOR GLOW (full-page ambient light) ── */
+#cur-glow{
+  position:fixed;z-index:599;pointer-events:none;
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,
+    rgba(212,146,74,.28) 0%,
+    rgba(139,104,208,.18) 40%,
+    transparent 68%
+  );
+  transform:translate(-50%,-50%);
+  transition:left .65s cubic-bezier(.16,1,.3,1), top .65s cubic-bezier(.16,1,.3,1);
+  will-change:left,top;
+  mix-blend-mode:screen;
+}
+html.light #cur-glow{
+  background:radial-gradient(circle,
+    rgba(212,146,74,.16) 0%,
+    rgba(139,104,208,.12) 40%,
+    transparent 68%
+  );
+  mix-blend-mode:multiply;
+}
+@media(hover:none){#cur-glow{display:none;}}
+/* ══ FOCUS VISIBLE ══ */
+:focus-visible{outline:2px solid var(--g2);outline-offset:3px;border-radius:4px;}
+.nav-links a:focus-visible,.clink:focus-visible{outline-color:var(--acc);outline-offset:4px;}
+.wcard:focus-visible{outline:2px solid var(--g2);outline-offset:-2px;}
+.atnav:focus-visible{outline:2px solid var(--acc);outline-offset:-2px;}
+button:focus-visible{outline:2px solid var(--g2);outline-offset:3px;}
+/* ══ ANIMATIONS ══ */
+@keyframes fu{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+@keyframes su{from{transform:translateY(112%);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes popIn{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
+@keyframes gradShift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .72s ease,transform .72s ease;}
+.reveal.vis{opacity:1;transform:translateY(0);}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:960px){
+  #nav,#nav.scrolled{padding:16px 22px;}
+  .nav-links{display:none;}
+  #hero{padding:88px 22px 44px;min-height:auto;min-height:unset;grid-template-columns:1fr;grid-template-rows:auto auto;row-gap:28px;}
+  .hero-lower{margin-top:20px;padding-top:20px;}
+
+  .hero-desc{width:100%;}
+  .hero-left-content{grid-column:1;grid-row:1;}
+  .hero-right{grid-column:1;grid-row:2;align-items:flex-start;gap:16px;}
+  .companies{padding:15px 22px;}
+  section{padding:68px 22px;}
+  .story-layout{grid-template-columns:1fr;gap:24px;}
+
+  .story-bio-text{font-size:14px;line-height:1.75;}
+  .stat-cards{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .scard-stat{padding:16px 0 16px 0;gap:6px;}
+  .scard-stat-n{font-size:32px;}
+  .stat-icon svg{width:20px;height:20px;}
+  .skills-awards{grid-template-columns:1fr;gap:40px;}
+  .contact-layout{grid-template-columns:1fr;gap:44px;}
+  .sgrid{grid-template-columns:1fr;}
+  .wgrid{grid-template-columns:1fr;}
+  .wcard:first-child{grid-column:span 1;aspect-ratio:16/10;}
+  footer{flex-direction:column;gap:12px;text-align:center;padding:22px;}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}.reveal{opacity:1;transform:none;transition:none;}}
+
+/* ══════════════════════════════════════════════════
+   LAYER 1 — FLOATING PARTICLES (ambient, always on)
+   z-index:2, between mesh(0) and content(10)
+   Uses canvas #ptcl, completely separate from #grain
+══════════════════════════════════════════════════ */
+#ptcl{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.55;}
+html.light #ptcl{opacity:.35;}
+
+/* ══════════════════════════════════════════════════
+   LAYER 2 — SCROLL PROGRESS LINE (left edge)
+   Thin gradient line growing as you scroll
+══════════════════════════════════════════════════ */
+#sprog{
+  position:fixed;right:0;left:auto;top:0;width:2px;
+  height:0%;z-index:450;pointer-events:none;
+  background:linear-gradient(to bottom,var(--g2),var(--g1),var(--g3));
+  border-radius:0 2px 2px 0;
+  box-shadow:0 0 8px rgba(212,146,74,.4);
+  transition:height .08s linear;
+}
+
+/* ══════════════════════════════════════════════════
+   LAYER 3 — SPLIT TEXT REVEAL
+   [data-split] elements: each word slides up on scroll
+   Separate from .reveal — uses data attribute
+══════════════════════════════════════════════════ */
+.sv-word{
+  display:inline-block;
+  overflow:hidden;
+  vertical-align:bottom;
+}
+.sv-word-inner{
+  display:inline-block;
+  transform:translateY(110%);
+  opacity:0;
+  transition:transform .7s cubic-bezier(.16,1,.3,1), opacity .4s ease;
+}
+[data-split].sv-visible .sv-word-inner{
+  transform:translateY(0);
+  opacity:1;
+}
+/* stagger handled via inline transition-delay in JS */
+
+/* ══════════════════════════════════════════════════
+   LAYER 4 — COUNTER ROLL-UP
+   Stats 9+, 1k+, 20+ count up when in view
+══════════════════════════════════════════════════ */
+/* JS-driven, no CSS class needed beyond existing .sn */
+
+/* ══════════════════════════════════════════════════
+   LAYER 5 — MAGNETIC BUTTONS
+   .bp, .bg, .nav-hire subtly pull toward cursor
+   Uses CSS vars set by JS, no transform conflict
+══════════════════════════════════════════════════ */
+.bp,.bg,.nav-hire{
+  --mx:0px;--my:0px;
+  transform:translate(var(--mx),var(--my));
+}
+/* Override: preserve existing scale transforms on hover */
+.bp:hover{transform:translate(var(--mx),var(--my)) scale(1.04);}
+.bg:hover{transform:translate(var(--mx),var(--my));}
+.nav-hire:hover{transform:translate(var(--mx),var(--my)) scale(1.04);}
+
+/* ══════════════════════════════════════════════════
+   LAYER 6 — STAGGERED CARD ENTRANCE
+   Work cards come in sequentially (overrides existing reveal)
+══════════════════════════════════════════════════ */
+.wcard[data-card-idx]{
+  opacity:0;
+  transform:translateY(40px);
+  transition:opacity .65s cubic-bezier(.16,1,.3,1),
+             transform .65s cubic-bezier(.16,1,.3,1);
+}
+.wcard[data-card-idx].sv-card-in{
+  opacity:1;transform:translateY(0);
+}
+
+/* ══════════════════════════════════════════════════
+   LAYER 7 — SECTION BG COLOUR SHIFT
+   Subtle hue shift on each section's mesh overlay as you enter
+══════════════════════════════════════════════════ */
+.sv-section-bg{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  opacity:0;transition:opacity 1.2s ease;
+  border-radius:0;
+}
+section:hover .sv-section-bg,
+section.sv-in-view .sv-section-bg{opacity:1;}
+#work .sv-section-bg{background:radial-gradient(ellipse 60% 40% at 80% 20%,rgba(212,146,74,.04),transparent 70%);}
+#about .sv-section-bg{background:radial-gradient(ellipse 70% 50% at 20% 60%,rgba(139,104,208,.05),transparent 70%);}
+#services .sv-section-bg{background:radial-gradient(ellipse 60% 50% at 70% 80%,rgba(212,146,74,.04),transparent 70%);}
+#contact .sv-section-bg{background:radial-gradient(ellipse 80% 60% at 30% 40%,rgba(139,104,208,.05),transparent 70%);}
+
+/* ══════════════════════════════════════════════════
+   LAYER 8 — HORIZONTAL SCROLL SERVICES
+   Services grid scrolls horizontally
+══════════════════════════════════════════════════ */
+@media(min-width:961px){
+  #services .sgrid{
+    display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;cursor:grab;
+  }
+  #services .sgrid::-webkit-scrollbar{display:none;}
+  #services .sgrid:active{cursor:grabbing;}
+  #services .scard{
+    flex:0 0 320px;scroll-snap-align:start;
+    border-right:1px solid var(--line);
+  }
+  #services .scard:last-child{border-right:none;}
+  /* drag hint arrow */
+  #svc-hint{
+    display:flex;align-items:center;gap:8px;
+    font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--dim);margin-bottom:20px;animation:kHintPulse 2s ease-in-out 2s 3 both;
+  }
+  #svc-hint svg{animation:kHintSlide 1.5s ease-in-out 2s 3 both;}
+  @keyframes kHintPulse{0%,100%{opacity:.4}50%{opacity:1}}
+  @keyframes kHintSlide{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+}
+@media(max-width:960px){#svc-hint{display:none;}}
+
+/* ══════════════════════════════════════════════════
+   LAYER 9 — TEXT SCRAMBLE
+   Nav links scramble letters on hover
+   Applied via JS, no CSS class needed
+══════════════════════════════════════════════════ */
+.sv-scramble{display:inline-block;}
+
+/* ══════════════════════════════════════════════════
+   LAYER 10 — NUMBER COUNTER
+   Invisible span for screen readers, visual for sighted
+══════════════════════════════════════════════════ */
+.sv-count{display:inline;}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important;}
+/* ══════════════════════════════════════════════════
+   LAYER 1 — FLOATING PARTICLES (ambient, always on)
+   z-index:2, between mesh(0) and content(10)
+   Uses canvas #ptcl, completely separate from #grain
+══════════════════════════════════════════════════ */
+#ptcl{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.55;}
+html.light #ptcl{opacity:.35;}
+
+/* ══════════════════════════════════════════════════
+   LAYER 2 — SCROLL PROGRESS LINE (left edge)
+   Thin gradient line growing as you scroll
+══════════════════════════════════════════════════ */
+#sprog{
+  position:fixed;right:0;left:auto;top:0;width:2px;
+  height:0%;z-index:450;pointer-events:none;
+  background:linear-gradient(to bottom,var(--g2),var(--g1),var(--g3));
+  border-radius:0 2px 2px 0;
+  box-shadow:0 0 8px rgba(212,146,74,.4);
+  transition:height .08s linear;
+}
+
+/* ══════════════════════════════════════════════════
+   LAYER 3 — SPLIT TEXT REVEAL
+   [data-split] elements: each word slides up on scroll
+   Separate from .reveal — uses data attribute
+══════════════════════════════════════════════════ */
+.sv-word{
+  display:inline-block;
+  overflow:hidden;
+  vertical-align:bottom;
+}
+.sv-word-inner{
+  display:inline-block;
+  transform:translateY(110%);
+  opacity:0;
+  transition:transform .7s cubic-bezier(.16,1,.3,1), opacity .4s ease;
+}
+[data-split].sv-visible .sv-word-inner{
+  transform:translateY(0);
+  opacity:1;
+}
+/* stagger handled via inline transition-delay in JS */
+
+/* ══════════════════════════════════════════════════
+   LAYER 4 — COUNTER ROLL-UP
+   Stats 9+, 1k+, 20+ count up when in view
+══════════════════════════════════════════════════ */
+/* JS-driven, no CSS class needed beyond existing .sn */
+
+/* ══════════════════════════════════════════════════
+   LAYER 5 — MAGNETIC BUTTONS
+   .bp, .bg, .nav-hire subtly pull toward cursor
+   Uses CSS vars set by JS, no transform conflict
+══════════════════════════════════════════════════ */
+.bp,.bg,.nav-hire{
+  --mx:0px;--my:0px;
+  transform:translate(var(--mx),var(--my));
+}
+/* Override: preserve existing scale transforms on hover */
+.bp:hover{transform:translate(var(--mx),var(--my)) scale(1.04);}
+.bg:hover{transform:translate(var(--mx),var(--my));}
+.nav-hire:hover{transform:translate(var(--mx),var(--my)) scale(1.04);}
+
+/* ══════════════════════════════════════════════════
+   LAYER 6 — STAGGERED CARD ENTRANCE
+   Work cards come in sequentially (overrides existing reveal)
+══════════════════════════════════════════════════ */
+.wcard[data-card-idx]{
+  opacity:0;
+  transform:translateY(40px);
+  transition:opacity .65s cubic-bezier(.16,1,.3,1),
+             transform .65s cubic-bezier(.16,1,.3,1);
+}
+.wcard[data-card-idx].sv-card-in{
+  opacity:1;transform:translateY(0);
+}
+
+/* ══════════════════════════════════════════════════
+   LAYER 7 — SECTION BG COLOUR SHIFT
+   Subtle hue shift on each section's mesh overlay as you enter
+══════════════════════════════════════════════════ */
+.sv-section-bg{
+  position:absolute;inset:0;z-index:0;pointer-events:none;
+  opacity:0;transition:opacity 1.2s ease;
+  border-radius:0;
+}
+section:hover .sv-section-bg,
+section.sv-in-view .sv-section-bg{opacity:1;}
+#work .sv-section-bg{background:radial-gradient(ellipse 60% 40% at 80% 20%,rgba(212,146,74,.04),transparent 70%);}
+#about .sv-section-bg{background:radial-gradient(ellipse 70% 50% at 20% 60%,rgba(139,104,208,.05),transparent 70%);}
+#services .sv-section-bg{background:radial-gradient(ellipse 60% 50% at 70% 80%,rgba(212,146,74,.04),transparent 70%);}
+#contact .sv-section-bg{background:radial-gradient(ellipse 80% 60% at 30% 40%,rgba(139,104,208,.05),transparent 70%);}
+
+/* ══════════════════════════════════════════════════
+   LAYER 8 — HORIZONTAL SCROLL SERVICES
+   Services grid scrolls horizontally
+══════════════════════════════════════════════════ */
+@media(min-width:961px){
+  #services .sgrid{
+    display:flex;flex-wrap:nowrap;overflow-x:auto;gap:0;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;cursor:grab;
+  }
+  #services .sgrid::-webkit-scrollbar{display:none;}
+  #services .sgrid:active{cursor:grabbing;}
+  #services .scard{
+    flex:0 0 320px;scroll-snap-align:start;
+    border-right:1px solid var(--line);
+  }
+  #services .scard:last-child{border-right:none;}
+  /* drag hint arrow */
+  #svc-hint{
+    display:flex;align-items:center;gap:8px;
+    font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--dim);margin-bottom:20px;animation:kHintPulse 2s ease-in-out 2s 3 both;
+  }
+  #svc-hint svg{animation:kHintSlide 1.5s ease-in-out 2s 3 both;}
+  @keyframes kHintPulse{0%,100%{opacity:.4}50%{opacity:1}}
+  @keyframes kHintSlide{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+}
+@media(max-width:960px){#svc-hint{display:none;}}
+
+/* ══════════════════════════════════════════════════
+   LAYER 9 — TEXT SCRAMBLE
+   Nav links scramble letters on hover
+   Applied via JS, no CSS class needed
+══════════════════════════════════════════════════ */
+.sv-scramble{display:inline-block;}
+
+/* ══════════════════════════════════════════════════
+   LAYER 10 — NUMBER COUNTER
+   Invisible span for screen readers, visual for sighted
+══════════════════════════════════════════════════ */
+.sv-count{display:inline;}
+</style></noscript>
+</head>
+<body>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none">
+  <defs>
+    <linearGradient id="gOrangePurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4924a"/>
+      <stop offset="100%" stop-color="#8b68d0"/>
+    </linearGradient>
+    <linearGradient id="gPurpleOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b68d0"/>
+      <stop offset="100%" stop-color="#d4924a"/>
+    </linearGradient>
+    <linearGradient id="gOrangeOnly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4924a"/>
+      <stop offset="100%" stop-color="#c97040"/>
+    </linearGradient>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="mesh" aria-hidden="true">
+  <div class="mb mb1"></div><div class="mb mb2"></div><div class="mb mb3"></div>
+</div>
+<canvas id="grain" aria-hidden="true"></canvas>
+<div id="sprog" aria-hidden="true"></div>
+<canvas id="ptcl" aria-hidden="true"></canvas>
+<div id="cur-glow" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div>
+<div id="cdot" aria-hidden="true"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-logo" href="#">Sri Vidhya</a>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">What I Do</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-end">
+    <button id="themeBtn" aria-label="Switch to light mode">
+      <span class="ti ti-moon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+      <span class="ti ti-sun" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span>
+    </button>
+    <button id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span></button>
+    <button class="nav-hire" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+  </div>
+</nav>
+<div id="mob-nav" role="dialog" aria-label="Navigation menu">
+  <a href="#work" onclick="closeMobNav()">Work</a>
+  <a href="#about" onclick="closeMobNav()">About</a>
+  <a href="#services" onclick="closeMobNav()">What I Do</a>
+  <a href="#contact" onclick="closeMobNav()">Contact</a>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section id="hero"><div id="hero-spotlight" aria-hidden="true"></div>
+  <!-- LEFT col: all text -->
+  <div class="hero-left-content">
+    <div class="hero-kicker" aria-hidden="true">
+      <span>Senior Creative Lead · Right to Work in the UK</span>
+    </div>
+    <h1 class="hero-h1">
+      <span class="ln"><span>I've always believed</span></span>
+      <span class="ln"><span><em>the right visual</em> can change</span></span>
+      <span class="ln"><span><span class="gw">how a room thinks.</span></span></span>
+    </h1>
+    <div class="hero-lower">
+      <div class="hero-desc-wrap">
+        <p class="hero-desc">
+          <strong>9+ years</strong> shaping brands, products and executive narratives across <strong>McKinsey, Wells Fargo, GFG Alliance</strong> and the <strong>UAE Government.</strong> Now bringing that depth to a UK team.
+        </p>
+      </div>
+    </div>
+  </div>
+  <!-- RIGHT col: pill + stats + buttons -->
+  <div class="hero-right">
+    <div class="status-pill"><span class="sdot" aria-hidden="true"></span>Open to full-time roles</div>
+    <div class="hero-stats">
+      <div><div class="sn">9+</div><div class="sl">Years</div></div>
+      <div><div class="sn">1k+</div><div class="sl">Decks</div></div>
+      <div><div class="sn">20+</div><div class="sl">Team led</div></div>
+    </div>
+    <div class="hero-btns">
+      <button class="bp" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})">View Work ↓</button>
+      <button class="bg" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANIES -->
+<div class="companies">
+  <span class="co-lbl">Worked with</span>
+  <div class="co-list">
+    <span class="co">McKinsey &amp; Company</span><span class="co-dot">·</span>
+    <span class="co">Evalueserve</span><span class="co-dot">·</span>
+    <span class="co">Wells Fargo</span><span class="co-dot">·</span>
+    <span class="co">GFG Alliance</span><span class="co-dot">·</span>
+    <span class="co">Lunate Capital</span><span class="co-dot">·</span>
+    <span class="co">Emirates Council · UAE Gov</span>
+  </div>
+</div>
+
+<!-- WORK -->
+<section id="work"><div class="sv-section-bg" aria-hidden="true"></div>
+  <div class="stag reveal"><div class="stag-bar"></div><span>Selected Work</span></div>
+  <h2 class="sh" data-split>Where design <em>met</em> high stakes.</h2>
+
+  <div class="wgrid">
+    <article class="wcard wc1" data-card-idx="0" role="button" aria-label="View Emirates Council project : Brand & Government · UAE" reveal" tabindex="0">
+      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi0"></div></div>
+      <div class="wcard-grad"></div>
+      <div class="upload-zone"><label class="uz-inner" for="up0"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up0" accept="image/*" data-img="wi0"></div>
+      <div class="wcard-arr">↗</div>
+      <div class="wcard-info"><div class="wcard-tag">Brand & Government · UAE</div><h3 class="wcard-title">Emirates Council of Rural Development</h3><div class="wcard-sub">Brand identity · Social campaigns · Exhibition artwork · AI bots</div></div>
+    </article>
+    <article class="wcard wc2" data-card-idx="1" role="button" aria-label="View McKinsey &amp; Company project : Executive Presentations" reveal d1" tabindex="0">
+      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi1"></div></div>
+      <div class="wcard-grad"></div>
+      <div class="upload-zone"><label class="uz-inner" for="up1"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up1" accept="image/*" data-img="wi1"></div>
+      <div class="wcard-arr">↗</div>
+      <div class="wcard-info"><div class="wcard-tag">Executive Presentations · Global</div><h3 class="wcard-title">McKinsey &amp; Company</h3><div class="wcard-sub">1,000+ SteerCo decks · Narrative design · Visual frameworks</div></div>
+    </article>
+    <article class="wcard wc3" data-card-idx="2" role="button" aria-label="View GFG Alliance project : Rebranding & COP28" reveal" tabindex="0">
+      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi2"></div></div>
+      <div class="wcard-grad"></div>
+      <div class="upload-zone"><label class="uz-inner" for="up2"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up2" accept="image/*" data-img="wi2"></div>
+      <div class="wcard-arr">↗</div>
+      <div class="wcard-info"><div class="wcard-tag">Rebranding · COP28 · Dubai</div><h3 class="wcard-title">GFG Alliance / Liberty Steel</h3><div class="wcard-sub">5+ brand resets · Board presentations · Design systems</div></div>
+    </article>
+    <article class="wcard wc4" data-card-idx="3" role="button" aria-label="View Wells Fargo project : Finance & Product Design" reveal d1" tabindex="0">
+      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi3"></div></div>
+      <div class="wcard-grad"></div>
+      <div class="upload-zone"><label class="uz-inner" for="up3"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up3" accept="image/*" data-img="wi3"></div>
+      <div class="wcard-arr">↗</div>
+      <div class="wcard-info"><div class="wcard-tag">Finance · Product Design · India</div><h3 class="wcard-title">Wells Fargo</h3><div class="wcard-sub">Commercial banking UX · PowerBI dashboards · Investor materials</div></div>
+    </article>
+    <article class="wcard wc5" data-card-idx="4" role="button" aria-label="View Evalueserve project : Team Leadership" reveal d2" tabindex="0">
+      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi4"></div></div>
+      <div class="wcard-grad"></div>
+      <div class="upload-zone"><label class="uz-inner" for="up4"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up4" accept="image/*" data-img="wi4"></div>
+      <div class="wcard-arr">↗</div>
+      <div class="wcard-info"><div class="wcard-tag">Team Leadership · Consulting</div><h3 class="wcard-title">Evalueserve</h3><div class="wcard-sub">Led 20+ designers globally · Quality control · Senior escalation</div></div>
+    </article>
+  </div>
+</section>
+
+<!-- TAPE -->
+<div class="tape" aria-hidden="true">
+  <div class="tape-track">
+    <span class="tape-item"><span aria-hidden="true">·</span>Brand & Visual Identity</span><span class="tape-item"><span aria-hidden="true">·</span>UI/UX Design</span><span class="tape-item"><span aria-hidden="true">·</span>Motion & Animation</span><span class="tape-item"><span aria-hidden="true">·</span>Presentation Design</span><span class="tape-item"><span aria-hidden="true">·</span>Data Visualisation</span><span class="tape-item"><span aria-hidden="true">·</span>Applied AI</span><span class="tape-item"><span aria-hidden="true">·</span>Creative Direction</span><span class="tape-item"><span aria-hidden="true">·</span>Packaging & Print</span>
+    <span class="tape-item"><span aria-hidden="true">·</span>Brand & Visual Identity</span><span class="tape-item"><span aria-hidden="true">·</span>UI/UX Design</span><span class="tape-item"><span aria-hidden="true">·</span>Motion & Animation</span><span class="tape-item"><span aria-hidden="true">·</span>Presentation Design</span><span class="tape-item"><span aria-hidden="true">·</span>Data Visualisation</span><span class="tape-item"><span aria-hidden="true">·</span>Applied AI</span><span class="tape-item"><span aria-hidden="true">·</span>Creative Direction</span><span class="tape-item"><span aria-hidden="true">·</span>Packaging & Print</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about"><div class="sv-section-bg" aria-hidden="true"></div>
+  <div class="stag reveal"><div class="stag-bar"></div><span>About</span></div>
+  <h2 class="sh" data-split><em>Versatile</em> by design. Senior by experience.</h2>
+
+  <div class="reveal d2">
+    <div class="about-tabs-nav" role="tablist">
+      <button class="atnav active" role="tab" aria-selected="true"  aria-controls="tab-story"  id="btn-story">My Story</button>
+      <button class="atnav"        role="tab" aria-selected="false" aria-controls="tab-exp"    id="btn-exp">Experience</button>
+      <button class="atnav"        role="tab" aria-selected="false" aria-controls="tab-skills" id="btn-skills">Skills & Awards</button>
+    </div>
+
+    <!-- MY STORY: text left, stat cards right -->
+    <div class="about-tab active" id="tab-story" role="tabpanel" aria-labelledby="btn-story" tabindex="0">
+      <div class="story-layout">
+        <div class="story-bio">
+          <div class="story-bio-text">
+            <p>I'm Sri Vidhya, a <strong>Senior Creative Lead</strong> with 9+ years at the intersection of design and high-stakes business. From SteerCo narratives at McKinsey to UAE government brand platforms, I bring <strong>strategic clarity</strong> to every brief.</p>
+            <p>I'm fluent across <strong>brand, UI/UX, motion and data visualisation</strong> and I use AI not as a shortcut, but as a <strong>creative multiplier</strong> to sharpen ideas faster and smarter. I've led teams, managed 20+ designers globally, and delivered under pressure at the world's most demanding firms.</p>
+          </div>
+
+        </div>
+        <div class="stat-cards">
+          <!-- each card: SVG line icon + number + label -->
+          <div class="scard-stat">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div><div class="scard-stat-n" data-count="9" data-suffix="+">9+</div><div class="scard-stat-l">Years experience</div></div>
+          </div>
+          <div class="scard-stat">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                
+                <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <div><div class="scard-stat-n" data-count="1000" data-suffix="k+">1k+</div><div class="scard-stat-l">Decks delivered</div></div>
+          </div>
+          <div class="scard-stat">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div><div class="scard-stat-n" data-count="20" data-suffix="+">20+</div><div class="scard-stat-l">Designers led</div></div>
+          </div>
+          <div class="scard-stat">
+            <div class="stat-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                
+                <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+            </div>
+            <div><div class="scard-stat-n" data-count="5" data-suffix="+">5+</div><div class="scard-stat-l">Brand awards</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="about-tab" id="tab-exp" role="tabpanel" aria-labelledby="btn-exp" tabindex="0">
+      <div class="tl-hint" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        Drag to explore
+      </div>
+      <div class="tl" id="tlTrack">
+        <div class="tl-item"><div class="tl-date">Nov 2024 – Dec 2025</div><div class="tl-role">Senior Brand Specialist</div><div class="tl-co">Emirates Council of Rural Development, Govt of UAE · Abu Dhabi</div><div class="tl-desc">Led brand & digital design for government platforms across 20+ entities. UI/UX, exhibitions, AI workflow bots.</div></div>
+        <div class="tl-item"><div class="tl-date">Aug – Nov 2024</div><div class="tl-role">Design Specialist Associate</div><div class="tl-co">Lunate Capital LLC · Dubai</div><div class="tl-desc">Redesigned subsidiary brands, 200+ investor presentations, HR website.</div></div>
+        <div class="tl-item"><div class="tl-date">Jul 2023 – May 2024</div><div class="tl-role">Senior Design Associate</div><div class="tl-co">Liberty Steel Group – GFG Alliance · Dubai</div><div class="tl-desc">Board & COP28 presentations. Rebranded 5+ parent and subsidiary brands.</div></div>
+        <div class="tl-item"><div class="tl-date">Nov 2022 – Jun 2023</div><div class="tl-role">Senior Product Design Consultant</div><div class="tl-co">Wells Fargo · India</div><div class="tl-desc">End-to-end commercial banking product design. PowerBI to visual frameworks.</div></div>
+        <div class="tl-item"><div class="tl-date">Jun 2019 – Nov 2022</div><div class="tl-role">Design Manager</div><div class="tl-co">Evalueserve · India</div><div class="tl-desc">Led global team of 20+ designers. Senior escalation for high-stakes output.</div></div>
+        <div class="tl-item"><div class="tl-date">May 2016 – Jun 2019</div><div class="tl-role">Business Presentation Specialist</div><div class="tl-co">McKinsey &amp; Company · India</div><div class="tl-desc">1,000+ SteerCo presentations for global consulting teams.</div></div>
+      </div>
+    </div>
+
+    <!-- SKILLS & AWARDS -->
+    <div class="about-tab" id="tab-skills" role="tabpanel" aria-labelledby="btn-skills" tabindex="0">
+      <div class="skills-awards">
+        <div>
+          <div class="sblk-ttl">Core Skills</div>
+          <div class="skill-row"><span class="skill-name">Creative Direction</span><div class="skill-bar"><div class="skill-fill" data-w=".95"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Presentation Design</span><div class="skill-bar"><div class="skill-fill" data-w=".98"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Brand & Visual Identity</span><div class="skill-bar"><div class="skill-fill" data-w=".92"></div></div></div>
+          <div class="skill-row"><span class="skill-name">UI/UX Design</span><div class="skill-bar"><div class="skill-fill" data-w=".82"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Motion & Animation</span><div class="skill-bar"><div class="skill-fill" data-w=".78"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Data Visualisation</span><div class="skill-bar"><div class="skill-fill" data-w=".86"></div></div></div>
+          <div class="skill-row"><span class="skill-name">Applied AI</span><div class="skill-bar"><div class="skill-fill" data-w=".82"></div></div></div>
+          <div class="sblk-ttl" style="margin-top:28px">Tools</div>
+          <div class="tools-grid">
+            <span class="tpill">Adobe CC</span><span class="tpill">Figma</span><span class="tpill">Framer</span>
+            <span class="tpill">Webflow</span><span class="tpill">Blender</span><span class="tpill">After Effects</span>
+            <span class="tpill">Claude / ChatGPT</span><span class="tpill">Sketch</span><span class="tpill">Miro</span>
+            <span class="tpill">Canva</span><span class="tpill">PowerPoint</span><span class="tpill">Keynote</span>
+          </div>
+        </div>
+        <div>
+          <div class="sblk-ttl">Awards & Recognition</div>
+          <div class="alist">
+            <div class="aitm">
+              <div class="aitm-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="atxt"><strong>Best IQ Award & Best Performer of the Month</strong><br>Wells Fargo & Evalueserve Company Ltd</div>
+            </div>
+            <div class="aitm">
+              <div class="aitm-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="atxt"><strong>Best Quality Award</strong><br>McKinsey &amp; Company</div>
+            </div>
+            <div class="aitm">
+              <div class="aitm-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="atxt"><strong>Best Outgoing Student</strong><br>Bishop Heber College</div>
+            </div>
+            <div class="aitm">
+              <div class="aitm-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#gOrangePurple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="atxt"><strong>University Second Rank</strong><br>Bharathidasan University · 9.2 GPA</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services"><div class="sv-section-bg" aria-hidden="true"></div>
+  <div class="stag reveal"><div class="stag-bar"></div><span>What I Do</span></div>
+  <h2 class="sh" data-split>How I can <em>help</em> your team.</h2>
+  <div id="svc-hint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>Drag to explore</div>
+  <div class="sgrid" id="svcGrid">
+    <div class="scard reveal"><div class="snum">01</div><div class="stitle">Brand & Visual Identity</div><div class="sdesc">From brand strategy to full visual systems: logos, typography, colour, tone of voice. Built for consistency at scale.</div></div>
+    <div class="scard reveal d1"><div class="snum">02</div><div class="stitle">UI/UX & Product Design</div><div class="sdesc">Human-centred interfaces from research to polished high-fidelity prototypes in Figma, Framer and Webflow.</div></div>
+    <div class="scard reveal d2"><div class="snum">03</div><div class="stitle">Executive Presentations</div><div class="sdesc">Board decks and SteerCo materials that simplify complex narratives and command the room. 1,000+ delivered.</div></div>
+    <div class="scard reveal"><div class="snum">04</div><div class="stitle">Motion & Animation</div><div class="sdesc">Brand videos, animated social content, and motion systems from After Effects to in-browser interactions.</div></div>
+    <div class="scard reveal d1"><div class="snum">05</div><div class="stitle">Data Visualisation</div><div class="sdesc">Turning complex datasets and PowerBI dashboards into clear, beautiful frameworks executives act on.</div></div>
+    <div class="scard reveal d2"><div class="snum">06</div><div class="stitle">Applied AI in Design</div><div class="sdesc">Integrating Claude, ChatGPT and generative tools into real workflows. Faster concepts, smarter iteration.</div></div>
+  </div>
+</section>
+
+<!-- CONTACT: link cards -->
+<section id="contact"><div class="sv-section-bg" aria-hidden="true"></div>
+  <div class="stag reveal"><div class="stag-bar"></div><span>Contact</span></div>
+  <div class="contact-new reveal d1">
+
+    <!-- LEFT: headline + email -->
+    <div class="contact-new-left">
+      <div class="contact-avail">
+        <span class="contact-avail-dot" aria-hidden="true"></span>
+        Available for full-time roles in the UK
+      </div>
+      <div class="contact-big-text">
+        Open to the right<br>
+        <em>opportunity.</em><br>
+        <span class="ct-hl">Let's connect.</span>
+      </div>
+      <a class="contact-email-cta" id="emailLink" href="#">
+        <span class="contact-email-prefix">Drop me a line</span>
+        <span id="emailVal">srividhyanatarajan11@gmail.com</span>
+      </a>
+    </div>
+
+    <!-- RIGHT: pill cards stacked -->
+    <div class="contact-new-right">
+    <div class="contact-links-row" style="flex-direction:column;">
+      <a class="contact-link-item" href="tel:+447466632930">
+        <div class="cli-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="cli-text">
+          <span class="cli-label">Phone</span>
+          <span class="cli-value">+44 7466 632930</span>
+        </div>
+        <span class="cli-arrow">↗</span>
+      </a>
+      <a class="contact-link-item" href="https://www.linkedin.com/in/srividhya-uk/" target="_blank" rel="noopener noreferrer">
+        <div class="cli-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+        <div class="cli-text">
+          <span class="cli-label">LinkedIn</span>
+          <span class="cli-value">srividhya-uk</span>
+        </div>
+        <span class="cli-arrow">↗</span>
+      </a>
+      <a class="contact-link-item" href="#" target="_blank" rel="noopener">
+        <div class="cli-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        </div>
+        <div class="cli-text">
+          <span class="cli-label">Portfolio / Behance</span>
+          <span class="cli-value">See full work</span>
+        </div>
+        <span class="cli-arrow">↗</span>
+      </a>
+    </div>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="flogo">Sri Vidhya Natarajan</div>
+  <div class="fcopy">© 2026 · Senior Creative Lead · Right to work in the UK</div>
+  <nav class="flinks" aria-label="Footer links">
+    <a id="emailFooter" href="#">Email</a>
+    <a href="https://www.linkedin.com/in/srividhya-uk/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="#" target="_blank" rel="noopener">Behance</a>
+  </nav>
+</footer>
+
+<script>
+/* ── THEME ── */
+const H=document.documentElement,TB=document.getElementById('themeBtn');
+function setTheme(t){t==='light'?H.classList.add('light'):H.classList.remove('light');TB.setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode');try{localStorage.setItem('sv-t',t);}catch(e){}}
+setTheme((()=>{try{return localStorage.getItem('sv-t')||'dark';}catch(e){return 'dark';}})());
+TB.addEventListener('click',()=>setTheme(H.classList.contains('light')?'dark':'light'));
+
+/* ── CURSOR ── */
+const cur=document.getElementById('cur'),cdot=document.getElementById('cdot');
+let mx=0,my=0,cx=0,cy=0,curFrame;
+const cg=document.getElementById('cur-glow');
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cdot.style.left=mx+'px';cdot.style.top=my+'px';if(cg){cg.style.left=mx+'px';cg.style.top=my+'px';}});
+function lcLoop(){cx+=(mx-cx)*.12;cy+=(my-cy)*.12;cur.style.left=cx+'px';cur.style.top=cy+'px';curFrame=requestAnimationFrame(lcLoop);}
+lcLoop();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(curFrame);else lcLoop();});
+document.addEventListener('mouseover',e=>{
+  const t=e.target;
+  if(t.closest('.wcard[data-card-idx]')){
+    cur.setAttribute('data-label','view');cur.classList.add('labeled');cur.classList.remove('big');
+  } else if(t.closest('.clink')){
+    cur.setAttribute('data-label','open');cur.classList.add('labeled');cur.classList.remove('big');
+  } else if(t.closest('a,button,.tpill,.scard-stat')){
+    cur.removeAttribute('data-label');cur.classList.remove('labeled');cur.classList.add('big');
+  } else {
+    cur.removeAttribute('data-label');cur.classList.remove('labeled','big');
+  }
+});
+document.body.addEventListener('mouseleave',()=>cur.classList.add('hide'));
+document.body.addEventListener('mouseenter',()=>cur.classList.remove('hide'));
+
+/* ── NAV ── */
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>50),{passive:true});
+
+/* ── GRAIN ── */
+const gc=document.getElementById('grain'),gx=gc.getContext('2d');
+function rsz(){gc.width=innerWidth;gc.height=innerHeight;}rsz();let rsTimer;window.addEventListener('resize',()=>{clearTimeout(rsTimer);rsTimer=setTimeout(rsz,150);},{passive:true});
+let gf=0;(function grain(){if(++gf%4===0){const id=gx.createImageData(gc.width,gc.height),d=id.data;for(let i=0;i<d.length;i+=4){const v=Math.random()*255|0;d[i]=d[i+1]=d[i+2]=v;d[i+3]=14;}gx.putImageData(id,0,0);}requestAnimationFrame(grain);})();
+
+/* ── REVEAL ── */
+const ro=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');o.unobserve(e.target);}});},{threshold:.05,rootMargin:"0px 0px -10px 0px"});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+// Also immediately reveal anything already in viewport on load
+window.addEventListener('load',()=>{
+  document.querySelectorAll('.reveal:not(.vis)').forEach(el=>{
+    const r=el.getBoundingClientRect();
+    if(r.top < window.innerHeight) el.classList.add('vis');
+  });
+});
+
+/* ── SKILL BARS ── */
+function triggerBars(){document.querySelectorAll('.skill-fill').forEach(b=>{b.style.transform=`scaleX(${b.dataset.w})`;});}
+const bo=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){triggerBars();o.disconnect();}});},{threshold:.2});
+document.querySelectorAll('.skill-fill').forEach(b=>bo.observe(b));
+
+/* ── STAT CARD ICON DRAW ── */
+setTimeout(()=>{document.querySelectorAll('.scard-stat').forEach(c=>c.classList.add('drawn'));},600);
+
+
+/* ── ANCHOR SMOOTH SCROLL ── */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const target=document.querySelector(a.getAttribute('href'));
+    if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'});}
+  });
+});
+/* ── ABOUT TABS ── */
+document.querySelector('.about-tabs-nav').addEventListener('keydown',e=>{
+  const tabs=[...document.querySelectorAll('.atnav')];
+  const i=tabs.indexOf(document.activeElement);
+  if(i<0)return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+    e.preventDefault();
+    const next=e.key==='ArrowRight'?(i+1)%tabs.length:(i-1+tabs.length)%tabs.length;
+    tabs[next].click();tabs[next].focus();
+  }
+});
+document.querySelectorAll('.atnav').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.atnav').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false');});
+    document.querySelectorAll('.about-tab').forEach(t=>t.classList.remove('active'));
+    btn.classList.add('active');btn.setAttribute('aria-selected','true');
+    document.getElementById(btn.getAttribute('aria-controls')).classList.add('active');
+    if(btn.id==='btn-skills')setTimeout(triggerBars,100);
+  });
+});
+
+/* ── WORK CARD TILT ── */
+document.querySelectorAll('.wcard').forEach(card=>{
+  card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*5}deg)`;});
+  card.addEventListener('mouseleave',()=>{card.style.transform='';});
+  card.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='u'){e.preventDefault();card.querySelector('.upload-input')?.click();}});
+});
+
+/* ── IMAGE UPLOAD ── */
+document.querySelectorAll('.upload-input').forEach(inp=>{
+  inp.addEventListener('change',e=>{
+    const f=e.target.files[0];if(!f)return;
+    const r=new FileReader();
+    r.onload=ev=>{
+      const img=document.getElementById(inp.dataset.img);
+      img.style.backgroundImage=`url(${ev.target.result})`;
+      img.classList.add('on');
+      img.style.animation='none';
+      requestAnimationFrame(()=>{img.style.animation='popIn .55s cubic-bezier(.16,1,.3,1) both';});
+    };
+    r.readAsDataURL(f);
+  });
+});
+
+
+
+/* ── EMAIL OBFUSCATION ── */
+(function(){
+  const u='srividhyanatarajan11',d='gmail.com',e=u+'@'+d;
+  const el=document.getElementById('emailLink');
+  const val=document.getElementById('emailVal');
+  const ft=document.getElementById('emailFooter');
+  if(el)el.href='mailto:'+e;
+  if(val)val.textContent=e;
+  if(ft)ft.href='mailto:'+e;
+})();
+/* ── SVG PATH LENGTHS ── */
+document.querySelectorAll('.stat-icon svg *, .aitm-icon svg *, .clink-icon svg *').forEach(el=>{
+  if(el.getTotalLength){
+    try{
+      const len=el.getTotalLength();
+      el.style.strokeDasharray=len;
+      el.style.strokeDashoffset=0;
+    }catch(e){}
+  }
+});
+/* ── HAMBURGER ── */
+const hbtn=document.getElementById('hamburger'),mNav=document.getElementById('mob-nav');
+function closeMobNav(){hbtn.setAttribute('aria-expanded','false');mNav.classList.remove('open');document.body.style.overflow='';}
+hbtn.addEventListener('click',()=>{
+  const open=hbtn.getAttribute('aria-expanded')==='true';
+  hbtn.setAttribute('aria-expanded',String(!open));
+  mNav.classList.toggle('open',!open);
+  document.body.style.overflow=open?'':'hidden';
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobNav();});
+
+/* ═══════════════════════════════════════════════════════
+   SV ANIMATIONS v10
+   All vars prefixed sv_ to avoid collisions
+   Cursor: untouched (lcLoop/curFrame/mx/my/cx/cy)
+   Grain:  untouched (gc/gx/gf/rsTimer)
+   Reveal: untouched (ro/bo)
+═══════════════════════════════════════════════════════ */
+
+/* ── 1. FLOATING PARTICLES ── */
+(function(){
+  const pc=document.getElementById('ptcl');
+  if(!pc)return;
+  const px=pc.getContext('2d');
+  let pw=0,ph=0,sv_particles=[];
+  const PCOUNT=28;
+  function sv_resizeP(){pw=pc.width=innerWidth;ph=pc.height=innerHeight;}
+  sv_resizeP();
+  window.addEventListener('resize',sv_resizeP,{passive:true});
+  // Each particle: x,y,vx,vy,radius,opacity,opDir
+  for(let i=0;i<PCOUNT;i++){
+    sv_particles.push({
+      x:Math.random()*1400,y:Math.random()*900,
+      vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.18,
+      r:Math.random()*1.6+.5,
+      op:Math.random()*.5+.15,
+      opDir:Math.random()>.5?1:-1,opSpd:Math.random()*.004+.001,
+      col:Math.random()>.5?'212,146,74':'139,104,208'
+    });
+  }
+  function sv_drawP(){
+    pc.width=pw; // clear
+    sv_particles.forEach(p=>{
+      p.x+=p.vx; p.y+=p.vy;
+      p.op+=p.opDir*p.opSpd;
+      if(p.op>0.65||p.op<0.08)p.opDir*=-1;
+      if(p.x<-10)p.x=pw+10;
+      if(p.x>pw+10)p.x=-10;
+      if(p.y<-10)p.y=ph+10;
+      if(p.y>ph+10)p.y=-10;
+      px.beginPath();
+      px.arc(p.x,p.y,p.r,0,Math.PI*2);
+      px.fillStyle=`rgba(${p.col},${p.op})`;
+      px.fill();
+    });
+    requestAnimationFrame(sv_drawP);
+  }
+  sv_drawP();
+})();
+
+/* ── 2. SCROLL PROGRESS LINE ── */
+(function(){
+  const sp=document.getElementById('sprog');
+  if(!sp)return;
+  function sv_updProg(){
+    const s=document.documentElement;
+    const pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    sp.style.height=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',sv_updProg,{passive:true});
+  sv_updProg();
+})();
+
+/* ── 3. SPLIT TEXT REVEAL ── */
+(function(){
+  function sv_splitEl(el){
+    if(el.dataset.svSplit)return;
+    el.dataset.svSplit='1';
+    // Wrap each word preserving <em> etc
+    const nodes=[...el.childNodes];
+    el.innerHTML='';
+    nodes.forEach(node=>{
+      if(node.nodeType===3){
+        // text node — split by space
+        node.textContent.split(/(\s+)/).forEach(part=>{
+          if(!part.trim()){el.appendChild(document.createTextNode(part));return;}
+          const outer=document.createElement('span');
+          outer.className='sv-word';
+          const inner=document.createElement('span');
+          inner.className='sv-word-inner';
+          inner.textContent=part;
+          outer.appendChild(inner);
+          el.appendChild(outer);
+        });
+      } else if(node.nodeType===1){
+        // element node (em, strong, br etc)
+        if(node.tagName==='BR'){el.appendChild(node.cloneNode());return;}
+        const outer=document.createElement('span');
+        outer.className='sv-word';
+        const inner=document.createElement('span');
+        inner.className='sv-word-inner';
+        inner.innerHTML=node.innerHTML;
+        inner.style.fontStyle=getComputedStyle(node).fontStyle;
+        inner.style.fontWeight=getComputedStyle(node).fontWeight;
+        inner.style.background=node.style.background||'';
+        inner.style.webkitBackgroundClip=node.style.webkitBackgroundClip||'';
+        inner.style.webkitTextFillColor=node.style.webkitTextFillColor||'';
+        inner.style.backgroundClip=node.style.backgroundClip||'';
+        outer.appendChild(inner);
+        el.appendChild(outer);
+      }
+    });
+    // apply stagger delays
+    el.querySelectorAll('.sv-word-inner').forEach((w,i)=>{
+      w.style.transitionDelay=(i*0.06)+'s';
+    });
+  }
+  const sv_splitObs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        sv_splitEl(e.target);
+        requestAnimationFrame(()=>e.target.classList.add('sv-visible'));
+        sv_splitObs.unobserve(e.target);
+      }
+    });
+  },{threshold:.15});
+  document.querySelectorAll('[data-split]').forEach(el=>sv_splitObs.observe(el));
+})();
+
+/* ── 4. COUNTER ROLL-UP ── */
+(function(){
+  const sv_counters=[
+    {sel:'.hero-stats .sn',vals:['9+','1k+','20+']},
+  ];
+  function sv_animCount(el,target){
+    const num=parseInt(target)||0;
+    const suf=target.replace(/[0-9]/g,'');
+    if(!num){el.textContent=target;return;}
+    const dur=2800;
+    const startTime=performance.now();
+    function sv_tick(now){
+      const progress=Math.min((now-startTime)/dur,1);
+      const eased=1-Math.pow(1-progress,3);
+      const current=eased*num;
+      if(num>=1000){
+        const val=Math.max(0.2,Math.round(current/100)/10);
+        el.textContent=(val<1?val.toFixed(1):'1')+suf;
+      } else {
+        el.textContent=Math.max(1,Math.round(current))+suf;
+      }
+      if(progress<1)requestAnimationFrame(sv_tick);
+      else el.textContent=(num>=1000?'1':num)+suf;
+    }
+    requestAnimationFrame(sv_tick);
+  }
+  // Observe the stats container
+  const sv_statObs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting)return;
+      const sns=e.target.querySelectorAll('.sn');
+      const targets=['9+','1k+','20+'];
+      sns.forEach((sn,i)=>{if(targets[i])sv_animCount(sn,targets[i]);});
+      sv_statObs.unobserve(e.target);
+    });
+  },{threshold:.5});
+  const statsEl=document.querySelector('.hero-stats');
+  if(statsEl)sv_statObs.observe(statsEl);
+})();
+
+/* ── 5. MAGNETIC BUTTONS ── */
+(function(){
+  const sv_magnets=document.querySelectorAll('.bp,.bg,.nav-hire');
+  const STRENGTH=0.35;
+  sv_magnets.forEach(btn=>{
+    btn.addEventListener('mousemove',e=>{
+      const r=btn.getBoundingClientRect();
+      const dx=(e.clientX-(r.left+r.width/2))*STRENGTH;
+      const dy=(e.clientY-(r.top+r.height/2))*STRENGTH;
+      btn.style.setProperty('--mx',dx+'px');
+      btn.style.setProperty('--my',dy+'px');
+    });
+    btn.addEventListener('mouseleave',()=>{
+      btn.style.setProperty('--mx','0px');
+      btn.style.setProperty('--my','0px');
+    });
+  });
+})();
+
+/* ── 6. STAGGERED WORK CARD ENTRANCE ── */
+(function(){
+  const sv_cardObs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting)return;
+      const idx=parseInt(e.target.dataset.cardIdx)||0;
+      setTimeout(()=>e.target.classList.add('sv-card-in'),idx*90);
+      sv_cardObs.unobserve(e.target);
+    });
+  },{threshold:.1});
+  document.querySelectorAll('.wcard[data-card-idx]').forEach(c=>sv_cardObs.observe(c));
+})();
+
+/* ── 7. SECTION IN-VIEW CLASS (bg colour shift) ── */
+(function(){
+  const sv_secObs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      e.target.classList.toggle('sv-in-view',e.isIntersecting);
+    });
+  },{threshold:.2});
+  document.querySelectorAll('section').forEach(s=>sv_secObs.observe(s));
+})();
+
+/* ── 8. HORIZONTAL SCROLL SERVICES (drag) ── */
+(function(){
+  const grid=document.getElementById('svcGrid');
+  if(!grid)return;
+  let sv_isDrag=false,sv_startX=0,sv_scrollLeft=0;
+  grid.addEventListener('mousedown',e=>{
+    sv_isDrag=true;sv_startX=e.pageX-grid.offsetLeft;sv_scrollLeft=grid.scrollLeft;
+  });
+  document.addEventListener('mouseup',()=>{sv_isDrag=false;});
+  grid.addEventListener('mousemove',e=>{
+    if(!sv_isDrag)return;
+    e.preventDefault();
+    const x=e.pageX-grid.offsetLeft;
+    grid.scrollLeft=sv_scrollLeft-(x-sv_startX)*1.2;
+  });
+  // touch support
+  let sv_touchX=0;
+  grid.addEventListener('touchstart',e=>{sv_touchX=e.touches[0].clientX;},{passive:true});
+  grid.addEventListener('touchmove',e=>{
+    const diff=sv_touchX-e.touches[0].clientX;
+    grid.scrollLeft+=diff*.8;sv_touchX=e.touches[0].clientX;
+  },{passive:true});
+})();
+
+/* ── 9. TEXT SCRAMBLE on nav hover ── */
+(function(){
+  const CHARS='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+  function sv_scramble(el){
+    const orig=el.dataset.orig||el.textContent;
+    el.dataset.orig=orig;
+    let frame=0;
+    const total=10;
+    function sv_tick(){
+      el.textContent=orig.split('').map((ch,i)=>{
+        if(ch===' ')return ' ';
+        if(frame/total>i/orig.length)return ch;
+        return CHARS[Math.floor(Math.random()*CHARS.length)];
+      }).join('');
+      if(frame<total){frame++;requestAnimationFrame(sv_tick);}
+      else{el.textContent=orig;}
+    }
+    sv_tick();
+  }
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    a.addEventListener('mouseenter',()=>sv_scramble(a));
+  });
+  // Also company names in ticker tape area
+  document.querySelectorAll('.co').forEach(co=>{
+    co.addEventListener('mouseenter',()=>sv_scramble(co));
+  });
+})();
+
+/* ── HERO SPOTLIGHT ── */
+(function(){
+  const hs=document.getElementById('hero-spotlight');
+  const hero=document.getElementById('hero');
+  if(!hs||!hero)return;
+  hero.addEventListener('mousemove',e=>{
+    const r=hero.getBoundingClientRect();
+    const x=((e.clientX-r.left)/r.width*100).toFixed(1)+'%';
+    const y=((e.clientY-r.top)/r.height*100).toFixed(1)+'%';
+    hs.style.setProperty('--sx',x);
+    hs.style.setProperty('--sy',y);
+  });
+})();
+
+/* ── ABOUT STAT CARD COUNTERS ── */
+(function(){
+  function sv_countUp(el){
+    const target = parseInt(el.dataset.count);
+    const suffix = el.dataset.suffix || '';
+    const dur = 2200;
+    const startTime = performance.now();
+    function tick(now){
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / dur, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = eased * target;
+      if(target >= 1000){
+        // show one decimal: 0.2k → 0.5k → 1k+
+        const val = Math.max(0.2, Math.round(current/100)/10);
+        el.textContent = (val < 1 ? val.toFixed(1) : '1') + suffix;
+      } else {
+        el.textContent = Math.max(1, Math.round(current)) + suffix;
+      }
+      if(progress < 1) requestAnimationFrame(tick);
+      else el.textContent = target >= 1000 ? '1' + suffix : target + suffix;
+    }
+    requestAnimationFrame(tick);
+  }
+  const sv_aboutCountObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(!e.isIntersecting) return;
+      const nums = e.target.querySelectorAll('.scard-stat-n[data-count]');
+      nums.forEach((n, i) => setTimeout(() => sv_countUp(n), i * 150));
+      sv_aboutCountObs.unobserve(e.target);
+    });
+  }, {threshold: 0.4});
+  const statCards = document.querySelector('.stat-cards');
+  if(statCards) sv_aboutCountObs.observe(statCards);
+})();
+
+/* ── TIMELINE DRAG SCROLL ── */
+(function(){
+  const tl=document.querySelector('.tl');
+  if(!tl)return;
+  let sv_tlDrag=false,sv_tlX=0,sv_tlScroll=0;
+  tl.addEventListener('mousedown',e=>{sv_tlDrag=true;sv_tlX=e.pageX-tl.offsetLeft;sv_tlScroll=tl.scrollLeft;});
+  document.addEventListener('mouseup',()=>{sv_tlDrag=false;});
+  tl.addEventListener('mousemove',e=>{
+    if(!sv_tlDrag)return;e.preventDefault();
+    tl.scrollLeft=sv_tlScroll-(e.pageX-tl.offsetLeft-sv_tlX)*1.2;
+  });
+  let sv_tlTX=0;
+  tl.addEventListener('touchstart',e=>{sv_tlTX=e.touches[0].clientX;},{passive:true});
+  tl.addEventListener('touchmove',e=>{tl.scrollLeft+=sv_tlTX-e.touches[0].clientX;sv_tlTX=e.touches[0].clientX;},{passive:true});
+})();
+</script>
+</body>
+</html>
