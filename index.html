@@ -257,6 +257,7 @@ section{padding:108px 56px;position:relative;transition:background .4s ease,bord
 .wcard-title{font-family:var(--fd);font-size:22px;font-weight:300;color:#f5f0ff;line-height:1.2;margin-bottom:6px;}
 /* wcard first-child title size override removed — all cards uniform */
 .wcard-sub{font-size:12px;color:rgba(245,240,255,.5);line-height:1.6;margin-top:2px;}
+
 .wcard-arr{position:absolute;top:20px;right:20px;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;font-size:14px;opacity:0;transform:scale(.7) rotate(-45deg);transition:opacity .28s,transform .28s;}
 .wcard:hover .wcard-arr{opacity:1;transform:scale(1) rotate(0);}
 .upload-zone{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.45);backdrop-filter:blur(3px);opacity:0;transition:opacity .28s;z-index:8;}
@@ -470,7 +471,6 @@ section{padding:108px 56px;position:relative;transition:background .4s ease,bord
 
 /* ══ CONTACT REDESIGN ══ */
 .contact-new{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
-.contact-new-left{}
 .contact-new-right{display:flex;flex-direction:column;gap:14px;}
 @media(max-width:960px){.contact-new{grid-template-columns:1fr;gap:32px;}}
 .contact-big-text{
@@ -813,8 +813,175 @@ section.sv-in-view .sv-section-bg{opacity:1;}
    Invisible span for screen readers, visual for sighted
 ══════════════════════════════════════════════════ */
 .sv-count{display:inline;}
+
+/* ══════════════════════════════════════════════════
+   LOADING SCREEN
+══════════════════════════════════════════════════ */
+#sv-loader{
+  position:fixed;inset:0;z-index:9999;
+  background:var(--bg);
+  display:flex;align-items:center;justify-content:center;
+  pointer-events:all;
+  transition:opacity .6s cubic-bezier(.4,0,.2,1);
+}
+#sv-loader.sv-loader-out{
+  opacity:0;
+  pointer-events:none;
+}
+/* Portfolio label — top-left */
+#sv-loader-label{
+  position:absolute;top:32px;left:32px;
+  font-family:var(--fb);font-size:11px;
+  letter-spacing:.3em;text-transform:uppercase;
+  color:var(--muted);
+  opacity:0;transform:translateY(-20px);
+  animation:svlLabelIn .6s cubic-bezier(.4,0,.2,1) .1s forwards;
+}
+@media(min-width:768px){
+  #sv-loader-label{top:48px;left:48px;}
+}
+/* Counter — bottom-right */
+#sv-loader-counter{
+  position:absolute;bottom:32px;right:32px;
+  font-family:var(--fd);
+  font-size:clamp(56px,12vw,120px);
+  font-weight:300;line-height:1;
+  background:var(--gtxt);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  background-size:300% auto;
+  animation:svlCounterIn .6s cubic-bezier(.4,0,.2,1) .1s forwards, gradShift 4s linear infinite;
+  letter-spacing:-.02em;
+  font-variant-numeric:tabular-nums;
+  opacity:0;transform:translateY(20px);
+}
+@media(min-width:768px){
+  #sv-loader-counter{bottom:48px;right:48px;}
+}
+/* Rotating words — center */
+#sv-loader-word-wrap{
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+}
+.sv-loader-word{
+  position:absolute;
+  font-family:var(--fd);
+  font-size:clamp(36px,8vw,88px);
+  font-weight:300;
+  font-style:italic;
+  color:var(--txt);
+  opacity:.8;
+  letter-spacing:-.02em;
+  white-space:nowrap;
+  transition:none;
+}
+.sv-loader-word.sv-word-enter{
+  animation:svlWordIn .4s cubic-bezier(.4,0,.2,1) forwards;
+}
+.sv-loader-word.sv-word-exit{
+  animation:svlWordOut .4s cubic-bezier(.4,0,.2,1) forwards;
+}
+/* Progress bar — bottom edge */
+#sv-loader-track{
+  position:absolute;bottom:0;left:0;right:0;
+  height:3px;
+  background:rgba(245,240,255,.08);
+}
+#sv-loader-fill{
+  height:100%;transform-origin:left;
+  background:linear-gradient(90deg,#89AACC 0%,#4E85BF 100%);
+  box-shadow:0 0 8px rgba(137,170,204,.35);
+  transform:scaleX(0);
+  transition:transform .1s linear;
+}
+/* Keyframes */
+@keyframes svlLabelIn{
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes svlCounterIn{
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes svlWordIn{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:.8;transform:translateY(0);}
+}
+@keyframes svlWordOut{
+  from{opacity:.8;transform:translateY(0);}
+  to{opacity:0;transform:translateY(-20px);}
+}
+
+/* ══ WORK LIST ══ */
+.wlist{
+  max-width:100%;
+  margin:0;
+}
+.wlist-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:32px;
+  padding:28px 0;
+  border-top:1px solid var(--line);
+  cursor:pointer;
+  text-decoration:none;
+  color:inherit;
+  transition:border-color .25s;
+  will-change:transform,opacity;
+}
+.wlist-item:last-child{border-bottom:1px solid var(--line);}
+.wlist-item:hover{border-color:rgba(212,146,74,.45);}
+.wlist-left{flex:1;min-width:0;}
+.wlist-sub{
+  font-family:var(--fd);
+  font-size:25px;
+  font-weight:300;
+  line-height:1.15;
+  letter-spacing:-.01em;
+  color:var(--txt);
+  transition:color .25s;
+}
+.wlist-item:hover .wlist-sub{
+  background:var(--gtxt);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;background-size:300% auto;
+  animation:gradShift 4s linear infinite;
+}
+.wlist-right{
+  flex-shrink:0;
+  text-align:right;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  align-items:flex-end;
+}
+.wlist-tag{
+  font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--gtxt);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;
+}
+.wlist-title{
+  font-size:14px;font-weight:300;
+  color:var(--muted);
+  font-family:var(--fb);
+}
+.wlist-arr{
+  font-size:16px;margin-top:4px;
+  background:var(--gtxt);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;
+  opacity:0;transform:translateX(-6px);
+  transition:opacity .22s,transform .22s;
+}
+.wlist-item:hover .wlist-arr{opacity:1;transform:translateX(0);}
+@media(max-width:960px){
+  .wlist-sub{font-size:22px;}
+  .wlist-item{gap:16px;padding:22px 0;}
+  .wlist-right{display:none;}
+}
 </style>
-<noscript><style>.reveal{opacity:1!important;transform:none!important;}
+<noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+<style>
 /* ══════════════════════════════════════════════════
    LAYER 1 — FLOATING PARTICLES (ambient, always on)
    z-index:2, between mesh(0) and content(10)
@@ -949,9 +1116,206 @@ section.sv-in-view .sv-section-bg{opacity:1;}
    Invisible span for screen readers, visual for sighted
 ══════════════════════════════════════════════════ */
 .sv-count{display:inline;}
-</style></noscript>
+
+/* ══ GEOMETRIC HERO SHAPES ══ */
+#hero-geo{
+  position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+}
+.hg-shape{
+  position:absolute;
+  opacity:0;
+  animation:hgFadeIn .8s ease forwards;
+  will-change:transform;
+}
+/* Circle — compass arc */
+.hg-circle{
+  border-radius:50%;
+  border:1.5px solid rgba(212,146,74,.22);
+}
+.hg-circle2{
+  border:1px dashed rgba(139,104,208,.18);
+  border-radius:50%;
+}
+/* Triangle — set-square */
+.hg-triangle{
+  width:0;height:0;
+  background:none;border-radius:0;
+}
+/* Grid dot pattern */
+.hg-grid{
+  background-image:radial-gradient(circle, rgba(212,146,74,.35) 1px, transparent 1px);
+  background-size:18px 18px;
+  border-radius:4px;
+}
+/* Bezier path handled via SVG */
+.hg-svg{overflow:visible;}
+/* Ruler line */
+.hg-ruler{
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(212,146,74,.3),rgba(139,104,208,.25),transparent);
+}
+/* Animations */
+@keyframes hgFadeIn{
+  to{opacity:1;}
+}
+@keyframes hgRotateSlow{
+  to{transform:rotate(360deg);}
+}
+@keyframes hgFloat{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-14px);}
+}
+@keyframes hgPulse{
+  0%,100%{opacity:.15;}
+  50%{opacity:.35;}
+}
+@keyframes hgOrbit{
+  to{transform:rotate(360deg) translateX(0);}
+}
+@keyframes hgDraw{
+  to{stroke-dashoffset:0;}
+}
+
+/* ══ WORK LIST ══ */
+.wlist{
+  max-width:100%;
+  margin:0;
+}
+.wlist-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:32px;
+  padding:28px 0;
+  border-top:1px solid var(--line);
+  cursor:pointer;
+  text-decoration:none;
+  color:inherit;
+  transition:border-color .25s;
+  will-change:transform,opacity;
+}
+.wlist-item:last-child{border-bottom:1px solid var(--line);}
+.wlist-item:hover{border-color:rgba(212,146,74,.45);}
+.wlist-left{flex:1;min-width:0;}
+.wlist-sub{
+  font-family:var(--fd);
+  font-size:25px;
+  font-weight:300;
+  line-height:1.15;
+  letter-spacing:-.01em;
+  color:var(--txt);
+  transition:color .25s;
+}
+.wlist-item:hover .wlist-sub{
+  background:var(--gtxt);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;background-size:300% auto;
+  animation:gradShift 4s linear infinite;
+}
+.wlist-right{
+  flex-shrink:0;
+  text-align:right;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  align-items:flex-end;
+}
+.wlist-tag{
+  font-size:9px;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--gtxt);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;
+}
+.wlist-title{
+  font-size:14px;font-weight:300;
+  color:var(--muted);
+  font-family:var(--fb);
+}
+.wlist-arr{
+  font-size:16px;margin-top:4px;
+  background:var(--gtxt);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;
+  opacity:0;transform:translateX(-6px);
+  transition:opacity .22s,transform .22s;
+}
+.wlist-item:hover .wlist-arr{opacity:1;transform:translateX(0);}
+@media(max-width:960px){
+  .wlist-sub{font-size:22px;}
+  .wlist-item{gap:16px;padding:22px 0;}
+  .wlist-right{display:none;}
+}
+
+/* ══ ROLE CYCLING ══ */
+.hero-role-line{
+  display:flex;align-items:center;gap:8px;
+  margin-top:18px;padding-top:18px;
+  border-top:1px solid var(--line);
+  font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--dim);
+}
+.hero-role-word{
+  font-family:var(--fd);font-style:italic;
+  font-size:15px;letter-spacing:0;text-transform:none;
+  background:var(--gtxt);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;background-size:300% auto;
+  animation:gradShift 4s linear infinite;
+  display:inline-block;
+}
+@keyframes roleWordIn{
+  from{opacity:0;transform:translateY(8px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes roleWordOut{
+  from{opacity:1;transform:translateY(0);}
+  to{opacity:0;transform:translateY(-8px);}
+}
+.hero-role-word.role-in{animation:roleWordIn .35s ease forwards,gradShift 4s linear infinite;}
+.hero-role-word.role-out{animation:roleWordOut .35s ease forwards;}
+
+/* ══ NAV ACTIVE STATE ══ */
+.nav-links a.nav-active{
+  color:var(--txt);
+}
+.nav-links a.nav-active::after{
+  right:0;
+}
+
+/* ══ GSAP MARQUEE ══ */
+.gsap-marquee{
+  overflow:hidden;
+  white-space:nowrap;
+}
+.gsap-marquee-track{
+  display:inline-flex;
+  will-change:transform;
+}
+.gsap-marquee-item{
+  flex-shrink:0;padding:0 30px;
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+}
+.gsap-marquee-item span{
+  margin-right:9px;
+  background:var(--gtxt);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+</style>
+<!-- GSAP CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 </head>
 <body>
+
+<!-- LOADING SCREEN -->
+<div id="sv-loader" role="status" aria-label="Loading portfolio">
+  <div id="sv-loader-label" aria-hidden="true">Sri Vidhya Natarajan's Portfolio</div>
+  <div id="sv-loader-word-wrap" aria-hidden="true">
+    <span class="sv-loader-word" id="sv-loader-word">Design</span>
+  </div>
+  <div id="sv-loader-counter" aria-hidden="true">01</div>
+  <div id="sv-loader-track" aria-hidden="true">
+    <div id="sv-loader-fill"></div>
+  </div>
+</div>
+<div id="sv-page-wrapper" style="opacity:0;transition:opacity .5s ease-out;">
 
 <svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none">
   <defs>
@@ -1008,7 +1372,11 @@ section.sv-in-view .sv-section-bg{opacity:1;}
 <main id="main">
 
 <!-- HERO -->
-<section id="hero"><div id="hero-spotlight" aria-hidden="true"></div>
+<section id="hero">
+  <!-- Muted looping abstract background video -->
+  <video src="https://assets.mixkit.co/videos/preview/mixkit-abstract-moving-gradient-lines-and-shapes-20230-large.mp4" autoplay loop muted playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.12;mix-blend-mode:screen;z-index:0;pointer-events:none;" aria-hidden="true"></video>
+  <div id="hero-spotlight" aria-hidden="true"></div>
+
   <!-- LEFT col: all text -->
   <div class="hero-left-content">
     <div class="hero-kicker" aria-hidden="true">
@@ -1024,6 +1392,12 @@ section.sv-in-view .sv-section-bg{opacity:1;}
         <p class="hero-desc">
           <strong>9+ years</strong> shaping brands, products and executive narratives across <strong>McKinsey, Wells Fargo, GFG Alliance</strong> and the <strong>UAE Government.</strong> Now bringing that depth to a UK team.
         </p>
+        <!-- Role word cycling -->
+        <div class="hero-role-line">
+          <span>I</span>
+          <span class="hero-role-word" id="heroRoleWord">design</span>
+          <span>for impact.</span>
+        </div>
       </div>
     </div>
   </div>
@@ -1060,50 +1434,81 @@ section.sv-in-view .sv-section-bg{opacity:1;}
   <div class="stag reveal"><div class="stag-bar"></div><span>Selected Work</span></div>
   <h2 class="sh" data-split>Where design <em>met</em> high stakes.</h2>
 
-  <div class="wgrid">
-    <article class="wcard wc1" data-card-idx="0" role="button" aria-label="View Emirates Council project : Brand & Government · UAE" reveal" tabindex="0">
-      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi0"></div></div>
-      <div class="wcard-grad"></div>
-      <div class="upload-zone"><label class="uz-inner" for="up0"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up0" accept="image/*" data-img="wi0"></div>
-      <div class="wcard-arr">↗</div>
-      <div class="wcard-info"><div class="wcard-tag">Brand & Government · UAE</div><h3 class="wcard-title">Emirates Council of Rural Development</h3><div class="wcard-sub">Brand identity · Social campaigns · Exhibition artwork · AI bots</div></div>
-    </article>
-    <article class="wcard wc2" data-card-idx="1" role="button" aria-label="View McKinsey &amp; Company project : Executive Presentations" reveal d1" tabindex="0">
-      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi1"></div></div>
-      <div class="wcard-grad"></div>
-      <div class="upload-zone"><label class="uz-inner" for="up1"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up1" accept="image/*" data-img="wi1"></div>
-      <div class="wcard-arr">↗</div>
-      <div class="wcard-info"><div class="wcard-tag">Executive Presentations · Global</div><h3 class="wcard-title">McKinsey &amp; Company</h3><div class="wcard-sub">1,000+ SteerCo decks · Narrative design · Visual frameworks</div></div>
-    </article>
-    <article class="wcard wc3" data-card-idx="2" role="button" aria-label="View GFG Alliance project : Rebranding & COP28" reveal" tabindex="0">
-      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi2"></div></div>
-      <div class="wcard-grad"></div>
-      <div class="upload-zone"><label class="uz-inner" for="up2"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up2" accept="image/*" data-img="wi2"></div>
-      <div class="wcard-arr">↗</div>
-      <div class="wcard-info"><div class="wcard-tag">Rebranding · COP28 · Dubai</div><h3 class="wcard-title">GFG Alliance / Liberty Steel</h3><div class="wcard-sub">5+ brand resets · Board presentations · Design systems</div></div>
-    </article>
-    <article class="wcard wc4" data-card-idx="3" role="button" aria-label="View Wells Fargo project : Finance & Product Design" reveal d1" tabindex="0">
-      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi3"></div></div>
-      <div class="wcard-grad"></div>
-      <div class="upload-zone"><label class="uz-inner" for="up3"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up3" accept="image/*" data-img="wi3"></div>
-      <div class="wcard-arr">↗</div>
-      <div class="wcard-info"><div class="wcard-tag">Finance · Product Design · India</div><h3 class="wcard-title">Wells Fargo</h3><div class="wcard-sub">Commercial banking UX · PowerBI dashboards · Investor materials</div></div>
-    </article>
-    <article class="wcard wc5" data-card-idx="4" role="button" aria-label="View Evalueserve project : Team Leadership" reveal d2" tabindex="0">
-      <div class="wcard-inner"><div class="wcard-bg"></div><div class="wcard-img" id="wi4"></div></div>
-      <div class="wcard-grad"></div>
-      <div class="upload-zone"><label class="uz-inner" for="up4"><span class="uz-icon">⬆</span><span class="uz-txt">Upload Image</span></label><input class="upload-input" type="file" id="up4" accept="image/*" data-img="wi4"></div>
-      <div class="wcard-arr">↗</div>
-      <div class="wcard-info"><div class="wcard-tag">Team Leadership · Consulting</div><h3 class="wcard-title">Evalueserve</h3><div class="wcard-sub">Led 20+ designers globally · Quality control · Senior escalation</div></div>
-    </article>
+  <!-- WORK LIST -->
+  <div class="wlist">
+
+    <a class="wlist-item" href="https://www.mediaoffice.abudhabi/en/topic/emirates-council-for-balanced-development/" target="_blank" rel="noopener">
+      <div class="wlist-left">
+        <div class="wlist-sub">Brand identity · Social campaigns · Exhibition artwork · AI bots</div>
+      </div>
+      <div class="wlist-right">
+        <span class="wlist-tag">Brand &amp; Government · UAE</span>
+        <span class="wlist-title">Emirates Council of Rural Development</span>
+      </div>
+    </a>
+
+    <a class="wlist-item" href="https://www.mckinsey.com/" target="_blank" rel="noopener">
+      <div class="wlist-left">
+        <div class="wlist-sub">1,000+ SteerCo decks · Narrative design · Visual frameworks</div>
+      </div>
+      <div class="wlist-right">
+        <span class="wlist-tag">Executive Presentations · Global</span>
+        <span class="wlist-title">McKinsey &amp; Company</span>
+      </div>
+    </a>
+
+    <a class="wlist-item" href="https://libertysteelgroup.com/" target="_blank" rel="noopener">
+      <div class="wlist-left">
+        <div class="wlist-sub">5+ brand resets · Board presentations · Design systems</div>
+      </div>
+      <div class="wlist-right">
+        <span class="wlist-tag">Rebranding · COP28 · Dubai</span>
+        <span class="wlist-title">GFG Alliance / Liberty Steel</span>
+      </div>
+    </a>
+
+    <a class="wlist-item" href="https://www.wellsfargojobs.com/en/locations/wf-india-and-philippines/" target="_blank" rel="noopener">
+      <div class="wlist-left">
+        <div class="wlist-sub">Commercial banking UX · PowerBI dashboards · Investor materials</div>
+      </div>
+      <div class="wlist-right">
+        <span class="wlist-tag">Finance · Product Design · India</span>
+        <span class="wlist-title">Wells Fargo</span>
+      </div>
+    </a>
+
+    <a class="wlist-item" href="https://www.evalueserve.com/" target="_blank" rel="noopener">
+      <div class="wlist-left">
+        <div class="wlist-sub">Led 20+ designers globally · Quality control · Senior escalation</div>
+      </div>
+      <div class="wlist-right">
+        <span class="wlist-tag">Team Leadership · Consulting</span>
+        <span class="wlist-title">Evalueserve</span>
+      </div>
+    </a>
+
   </div>
 </section>
 
-<!-- TAPE -->
-<div class="tape" aria-hidden="true">
-  <div class="tape-track">
-    <span class="tape-item"><span aria-hidden="true">·</span>Brand & Visual Identity</span><span class="tape-item"><span aria-hidden="true">·</span>UI/UX Design</span><span class="tape-item"><span aria-hidden="true">·</span>Motion & Animation</span><span class="tape-item"><span aria-hidden="true">·</span>Presentation Design</span><span class="tape-item"><span aria-hidden="true">·</span>Data Visualisation</span><span class="tape-item"><span aria-hidden="true">·</span>Applied AI</span><span class="tape-item"><span aria-hidden="true">·</span>Creative Direction</span><span class="tape-item"><span aria-hidden="true">·</span>Packaging & Print</span>
-    <span class="tape-item"><span aria-hidden="true">·</span>Brand & Visual Identity</span><span class="tape-item"><span aria-hidden="true">·</span>UI/UX Design</span><span class="tape-item"><span aria-hidden="true">·</span>Motion & Animation</span><span class="tape-item"><span aria-hidden="true">·</span>Presentation Design</span><span class="tape-item"><span aria-hidden="true">·</span>Data Visualisation</span><span class="tape-item"><span aria-hidden="true">·</span>Applied AI</span><span class="tape-item"><span aria-hidden="true">·</span>Creative Direction</span><span class="tape-item"><span aria-hidden="true">·</span>Packaging & Print</span>
+<!-- GSAP MARQUEE -->
+<div class="tape gsap-marquee" aria-hidden="true" id="gsapMarquee">
+  <div class="gsap-marquee-track" id="gsapMarqueeTrack">
+    <span class="gsap-marquee-item"><span>·</span>Brand &amp; Visual Identity</span>
+    <span class="gsap-marquee-item"><span>·</span>UI/UX Design</span>
+    <span class="gsap-marquee-item"><span>·</span>Motion &amp; Animation</span>
+    <span class="gsap-marquee-item"><span>·</span>Presentation Design</span>
+    <span class="gsap-marquee-item"><span>·</span>Data Visualisation</span>
+    <span class="gsap-marquee-item"><span>·</span>Applied AI</span>
+    <span class="gsap-marquee-item"><span>·</span>Creative Direction</span>
+    <span class="gsap-marquee-item"><span>·</span>Packaging &amp; Print</span>
+    <span class="gsap-marquee-item"><span>·</span>Brand &amp; Visual Identity</span>
+    <span class="gsap-marquee-item"><span>·</span>UI/UX Design</span>
+    <span class="gsap-marquee-item"><span>·</span>Motion &amp; Animation</span>
+    <span class="gsap-marquee-item"><span>·</span>Presentation Design</span>
+    <span class="gsap-marquee-item"><span>·</span>Data Visualisation</span>
+    <span class="gsap-marquee-item"><span>·</span>Applied AI</span>
+    <span class="gsap-marquee-item"><span>·</span>Creative Direction</span>
+    <span class="gsap-marquee-item"><span>·</span>Packaging &amp; Print</span>
   </div>
 </div>
 
@@ -1266,7 +1671,7 @@ section.sv-in-view .sv-section-bg{opacity:1;}
       </div>
       <a class="contact-email-cta" id="emailLink" href="#">
         <span class="contact-email-prefix">Drop me a line</span>
-        <span id="emailVal">srividhyanatarajan11@gmail.com</span>
+        <span id="emailVal"><span class="__cf_email__" data-cfemail="2457564d524d404c5d454a45504556454e454a1515644349454d480a474b49">[email&#160;protected]</span></span>
       </a>
     </div>
 
@@ -1322,7 +1727,7 @@ section.sv-in-view .sv-section-bg{opacity:1;}
   </nav>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 /* ── THEME ── */
 const H=document.documentElement,TB=document.getElementById('themeBtn');
 function setTheme(t){t==='light'?H.classList.add('light'):H.classList.remove('light');TB.setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode');try{localStorage.setItem('sv-t',t);}catch(e){}}
@@ -1781,6 +2186,204 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobNav();});
   let sv_tlTX=0;
   tl.addEventListener('touchstart',e=>{sv_tlTX=e.touches[0].clientX;},{passive:true});
   tl.addEventListener('touchmove',e=>{tl.scrollLeft+=sv_tlTX-e.touches[0].clientX;sv_tlTX=e.touches[0].clientX;},{passive:true});
+})();
+/* ── LOADING SCREEN ── */
+(function(){
+  var loader = document.getElementById('sv-loader');
+  var fill   = document.getElementById('sv-loader-fill');
+  var counter= document.getElementById('sv-loader-counter');
+  var wordEl = document.getElementById('sv-loader-word');
+  var page   = document.getElementById('sv-page-wrapper');
+  if(!loader) return;
+
+  var words = ['Design','Create','Inspire'];
+  var wordIdx = 0;
+  var completed = false;
+
+  /* --- Word cycling --- */
+  function showWord(w, isFirst) {
+    if(isFirst){
+      wordEl.textContent = w;
+      wordEl.classList.add('sv-word-enter');
+      return;
+    }
+    /* exit current */
+    wordEl.classList.remove('sv-word-enter');
+    wordEl.classList.add('sv-word-exit');
+    setTimeout(function(){
+      wordEl.textContent = w;
+      wordEl.classList.remove('sv-word-exit');
+      wordEl.classList.add('sv-word-enter');
+    }, 400);
+  }
+
+  showWord(words[0], true);
+
+  var wordTimer = setInterval(function(){
+    wordIdx++;
+    if(wordIdx >= words.length){ clearInterval(wordTimer); return; }
+    showWord(words[wordIdx], false);
+  }, 900);
+
+  /* --- Progress counter + bar (2.7s) --- */
+  var duration = 2700;
+  var startTime = null;
+
+  function tick(ts){
+    if(!startTime) startTime = ts;
+    var elapsed = ts - startTime;
+    var progress = Math.min(elapsed / duration * 100, 100);
+
+    /* counter */
+    counter.textContent = Math.round(progress).toString().padStart(2,'0');
+    /* bar */
+    fill.style.transform = 'scaleX(' + (progress / 100) + ')';
+
+    if(progress < 100){
+      requestAnimationFrame(tick);
+    } else {
+      counter.textContent = '100';  /* 3 chars naturally, no pad needed */
+      fill.style.transform = 'scaleX(1)';
+      if(!completed){
+        completed = true;
+        /* 400ms delay then fade out */
+        setTimeout(function(){
+          loader.classList.add('sv-loader-out');
+          /* Page fades in after loader starts fading (~100ms offset) */
+          setTimeout(function(){
+            page.style.opacity = '1';
+            /* Remove loader from DOM after transition */
+            setTimeout(function(){ loader.remove(); }, 700);
+          }, 100);
+        }, 400);
+      }
+    }
+  }
+
+  requestAnimationFrame(tick);
+})();
+
+/* ══ GSAP ANIMATIONS ══ */
+(function(){
+  function initGSAP(){
+    if(typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+    gsap.registerPlugin(ScrollTrigger);
+
+    /* 1. Hero name reveal */
+    gsap.fromTo('.hero-h1 .ln span',
+      { opacity:0, y:60 },
+      { opacity:1, y:0, duration:1.2, ease:'power3.out', stagger:0.14, delay:0.1 }
+    );
+
+    /* 2. Hero blur-in */
+    gsap.fromTo(
+      ['.hero-kicker','.hero-desc','.hero-role-line','.hero-btns','.hero-right'],
+      { opacity:0, y:20, filter:'blur(10px)' },
+      { opacity:1, y:0, filter:'blur(0px)', duration:1, ease:'power2.out', stagger:0.1, delay:0.5 }
+    );
+
+    /* 4. Work list — scroll-linked right-to-left, one row at a time */
+    (function(){
+      var items = gsap.utils.toArray('.wlist-item');
+      gsap.set(items, { opacity: 0, x: 80, force3D: true });
+      items.forEach(function(item){
+        gsap.to(item, {
+          opacity : 1,
+          x       : 0,
+          ease    : 'power2.out',
+          scrollTrigger: {
+            trigger : item,
+            start   : 'top 90%',
+            end     : 'top 62%',
+            scrub   : 0.7,
+          }
+        });
+      });
+    })();
+
+    /* 5. Section tag + heading reveals */
+    gsap.utils.toArray('.stag').forEach(function(el){
+      gsap.fromTo(el,
+        { opacity:0, y:16 },
+        { opacity:1, y:0, duration:0.6, ease:'power2.out',
+          scrollTrigger:{ trigger:el, start:'top 88%', once:true } }
+      );
+    });
+    gsap.utils.toArray('[data-split]').forEach(function(el){
+      gsap.fromTo(el,
+        { opacity:0, y:30 },
+        { opacity:1, y:0, duration:0.9, ease:'power3.out',
+          scrollTrigger:{ trigger:el, start:'top 85%', once:true } }
+      );
+    });
+    gsap.utils.toArray('.scard').forEach(function(el, i){
+      gsap.fromTo(el,
+        { opacity:0, y:28 },
+        { opacity:1, y:0, duration:0.6, delay:i*0.07, ease:'power2.out',
+          scrollTrigger:{ trigger:el, start:'top 88%', once:true } }
+      );
+    });
+
+    /* 6. GSAP Marquee */
+    (function(){
+      var track = document.getElementById('gsapMarqueeTrack');
+      if(!track) return;
+      var clone = track.cloneNode(true);
+      clone.setAttribute('aria-hidden','true');
+      track.parentElement.appendChild(clone);
+      setTimeout(function(){
+        var w = track.scrollWidth;
+        gsap.to([track, clone], {
+          x: '-=' + w,
+          duration: 40,
+          ease: 'none',
+          repeat: -1,
+          modifiers: { x: gsap.utils.unitize(function(x){ return parseFloat(x) % w; }) }
+        });
+      }, 100);
+    })();
+
+    /* 7. Nav active state */
+    var navLinks = document.querySelectorAll('.nav-links a');
+    ['hero','work','about','services','contact'].forEach(function(id){
+      var sec = document.getElementById(id);
+      if(!sec) return;
+      ScrollTrigger.create({
+        trigger: sec, start:'top 55%', end:'bottom 55%',
+        onEnter:     function(){ setActive(id); },
+        onEnterBack: function(){ setActive(id); }
+      });
+    });
+    function setActive(id){
+      navLinks.forEach(function(a){
+        a.classList.toggle('nav-active', a.getAttribute('href') === '#'+id);
+      });
+    }
+  }
+  /* Fire after all scripts (including deferred CDN) are done */
+  window.addEventListener('load', initGSAP);
+  /* Also try immediately in case GSAP already loaded */
+  if(typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') initGSAP();
+})();
+
+/* ══ HERO ROLE CYCLING ══ */
+(function(){
+  var roles = ['design','create','lead','inspire','shape'];
+  var el = document.getElementById('heroRoleWord');
+  if(!el) return;
+  var idx = 0;
+  el.textContent = roles[0];
+  el.classList.add('role-in');
+  setInterval(function(){
+    el.classList.remove('role-in');
+    el.classList.add('role-out');
+    setTimeout(function(){
+      idx = (idx + 1) % roles.length;
+      el.textContent = roles[idx];
+      el.classList.remove('role-out');
+      el.classList.add('role-in');
+    }, 350);
+  }, 2200);
 })();
 </script>
 </body>
